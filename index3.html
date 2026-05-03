@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Memory Cards NL-FR</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+        margin: 0;
+        padding: 20px;
+        text-align: center;
+    }
+
+    h1 {
+        margin-bottom: 5px;
+    }
+
+    h2 {
+        margin-top: 0;
+        margin-bottom: 20px;
+        font-weight: normal;
+        color: #555;
+    }
+
+    .controls {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+        margin-bottom: 20px;
+    }
+
+    select, label {
+        font-size: 16px;
+    }
+
+    .card {
+        width: 350px;
+        margin: 0 auto;
+        background: white;
+        border-radius: 12px;
+        padding: 30px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+        cursor: pointer;
+        transition: transform 0.2s;
+        min-height: 200px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .card:hover {
+        transform: scale(1.03);
+    }
+
+    .nl {
+        font-size: 28px;
+        font-weight: bold;
+        color: #003366;
+        margin-bottom: 10px;
+    }
+
+    .fr {
+        font-size: 26px;
+        color: #444;
+        margin-bottom: 10px;
+    }
+
+    .sentence {
+        font-size: 16px;
+        color: #666;
+        margin-top: 10px;
+        line-height: 1.4;
+        white-space: pre-line;
+    }
+
+    .nav-buttons, .answer-buttons {
+        margin-top: 20px;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    button {
+        padding: 10px 20px;
+        font-size: 16px;
+        border: none;
+        background: #003366;
+        color: white;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #0055aa;
+    }
+
+    .correct {
+        background: #2e8b57;
+    }
+
+    .incorrect {
+        background: #b22222;
+    }
+</style>
+</head>
+<body>
+
+<h1>Memory Cards NL → FR</h1>
+<h2 id="counter">0 mot(s) trouvé(s)</h2>
+<h3 id="correctCounter">0 mot(s) correct(s)</h3>
+
+<div class="controls">
+    <div>
+        <label>Domaine :</label>
+        <select id="domainFilter">
+            <option value="all">Tous</option>
+            <option value="meeting">Meeting</option>
+            <option value="incident">Incident</option>
+            <option value="it">IT</option>
+            <option value="project">Project</option>
+            <option value="email">Email</option>
+        </select>
+    </div>
+
+    <div>
+        <label>Type :</label>
+        <select id="typeFilter">
+            <option value="all">Tous</option>
+            <option value="verb">Verbes</option>
+            <option value="adj">Adjectifs</option>
+            <option value="adv">Adverbes</option>
+        </select>
+    </div>
+
+    <div>
+        <label>
+            <input type="checkbox" id="showSentences">
+            Afficher les phrases NL/FR
+        </label>
+    </div>
+</div>
+
+<div class="card" id="card"></div>
+
+<div class="answer-buttons">
+    <button class="correct" id="correctBtn">Correct</button>
+    <button class="incorrect" id="incorrectBtn">Incorrect</button>
+</div>
+
+<div class="nav-buttons">
+    <button id="prevBtn">◀ Précédent</button>
+    <button id="nextBtn">Suivant ▶</button>
+</div>
+
+<script>
+let vocab = [];
+let filtered = [];
+let index = 0;
+let flipped = false;
+let correctCount = 0;
+
+async function loadData() {
+    const response = await fetch("vocabulaire.json");
+    const data = await response.json();
+    vocab = data.vocab;
+    applyFilters();
+}
+
+function updateCounters() {
+    document.getElementById("counter").textContent =
+        `${filtered.length} mot(s) restant(s)`;
+    document.getElementById("correctCounter").textContent =
+        `${correctCount} mot(s) correct(s)`;
+}
+
+function applyFilters() {
+    const domain = document.getElementById("domainFilter").value;
+    const type = document.getElementById("typeFilter").value;
+
+    filtered = vocab.filter(item =>
+        (domain === "all" || item.domain === domain) &&
+        (type === "all" || item.type === type)
+    );
+
+    index = 0;
+    flipped = false;
+    updateCounters();
+    renderCard();
+}
+
+function renderCard() {
+    const card = document.getElementById("card");
+    const showSentences = document.getElementById("showSentences").checked;
+
+    if (filtered.length === 0) {
+        card.innerHTML = "<div>🎉 Bravo ! Tous les mots sont maîtrisés.</div>";
+        return;
+    }
+
+    const item = filtered[index];
+
+    const front = `
+        <div class="nl">${item.nl}</div>
+        ${showSentences ? `<div class="sentence">${item.example_nl}</div>` : ""}
+    `;
+
+    const back = `
+        <div class="fr">${item.fr}</div>
+        ${showSentences ? `<div class="sentence">${item.example_fr}</div>` : ""}
+    `;
+
+    card.innerHTML = flipped ? back : front;
+}
+
+document.getElementById("card").addEventListener("click", () => {
+    flipped = !flipped;
+    renderCard();
+});
+
+document.getElementById("nextBtn").addEventListener("click", () => {
+    if (filtered.length === 0) return;
+    index = (index + 1) % filtered.length;
+    flipped = false;
+    renderCard();
+});
+
+document.getElementById("prevBtn").addEventListener("click", () => {
+    if (filtered.length === 0) return;
+    index = (index - 1 + filtered.length) % filtered.length;
+    flipped = false;
+    renderCard();
+});
+
+document.getElementById("correctBtn").addEventListener("click", () => {
+    if (filtered.length === 0) return;
+
+    filtered.splice(index, 1);
+    correctCount++;
+
+    if (index >= filtered.length) index = 0;
+
+    flipped = false;
+    updateCounters();
+    renderCard();
+});
+
+document.getElementById("incorrectBtn").addEventListener("click", () => {
+    if (filtered.length === 0) return;
+    index = (index + 1) % filtered.length;
+    flipped = false;
+    renderCard();
+});
+
+document.getElementById("domainFilter").addEventListener("change", applyFilters);
+document.getElementById("typeFilter").addEventListener("change", applyFilters);
+document.getElementById("showSentences").addEventListener("change", renderCard);
+
+loadData();
+</script>
+
+</body>
+</html>

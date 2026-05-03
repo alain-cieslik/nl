@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>NL-FR – Cours hebdomadaires</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+        margin: 0;
+        padding: 20px;
+        text-align: center;
+    }
+
+    h1 { margin-bottom: 5px; }
+    h2 { margin-top: 0; color: #555; }
+
+    .controls {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+        margin-bottom: 20px;
+    }
+
+    select, label { font-size: 16px; }
+
+    .card {
+        width: 350px;
+        margin: 0 auto;
+        background: white;
+        border-radius: 12px;
+        padding: 30px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+        cursor: pointer;
+        transition: transform 0.2s;
+        min-height: 200px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        position: relative;
+    }
+
+    .card:hover { transform: scale(1.03); }
+
+    .nl { font-size: 28px; font-weight: bold; color: #003366; }
+    .fr { font-size: 26px; color: #444; }
+
+    .sentence {
+        font-size: 16px;
+        color: #666;
+        margin-top: 10px;
+        line-height: 1.4;
+        white-space: pre-line;
+    }
+
+    .type-badge {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        background: #003366;
+        color: white;
+        padding: 4px 10px;
+        border-radius: 12px;
+        font-size: 14px;
+        text-transform: uppercase;
+        opacity: 0.85;
+    }
+
+    .nav-buttons, .answer-buttons {
+        margin-top: 20px;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    button {
+        padding: 10px 20px;
+        font-size: 16px;
+        border: none;
+        background: #003366;
+        color: white;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+    button:hover { background: #0055aa; }
+
+    .correct { background: #2e8b57; }
+    .incorrect { background: #b22222; }
+</style>
+</head>
+<body>
+
+<h1>NL → FR – Cours hebdomadaires</h1>
+<h2 id="counter">0 mot(s)</h2>
+
+<div class="controls">
+
+    <div>
+        <label>Cours :</label>
+        <select id="coursSelect"></select>
+    </div>
+
+    <div>
+        <label>Domaine :</label>
+        <select id="domainFilter">
+            <option value="all">Tous</option>
+            <option value="meeting">Meeting</option>
+            <option value="incident">Incident</option>
+            <option value="it">IT</option>
+            <option value="project">Project</option>
+            <option value="email">Email</option>
+        </select>
+    </div>
+
+    <div>
+        <label>Type :</label>
+        <select id="typeFilter">
+            <option value="all">Tous</option>
+            <option value="verb">Verbes</option>
+            <option value="adj">Adjectifs</option>
+            <option value="adv">Adverbes</option>
+            <option value="noun">Noms</option>
+        </select>
+    </div>
+
+    <div>
+        <label>
+            <input type="checkbox" id="showSentences">
+            Phrases NL/FR
+        </label>
+    </div>
+</div>
+
+<div class="card" id="card"></div>
+
+<div class="answer-buttons">
+    <button class="correct" id="correctBtn">Correct</button>
+    <button class="incorrect" id="incorrectBtn">Incorrect</button>
+</div>
+
+<div class="nav-buttons">
+    <button id="prevBtn">◀ Précédent</button>
+    <button id="nextBtn">Suivant ▶</button>
+</div>
+
+<script>
+let coursList = [];
+let vocab = [];
+let filtered = [];
+let index = 0;
+let flipped = false;
+let correctCount = 0;
+
+function shuffle(array) {
+    for (let i = array.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [array[i], array[j]] = [array[j], array[i]];
+    }
+}
+
+async function loadCoursList() {
+    const res = await fetch("cours/cours-index.json");
+    const data = await res.json();
+    coursList = data.cours;
+
+    const select = document.getElementById("coursSelect");
+    select.innerHTML = "";
+
+    coursList.forEach(file => {
+        const opt = document.createElement("option");
+        opt.value = file;
+
+        const match = file.match(/^NL-(\d{4})(\d{2})(\d{2})\.json$/);
+
+        if (match) {
+            const yyyy = match[1];
+            const mm = match[2];
+            const dd = match[3];
+            opt.textContent = `Cours du ${dd}/${mm}/${yyyy}`;
+        } else {
+            opt.textContent = file;
+        }
+
+        select.appendChild(opt);
+    });
+
+    loadCours(select.value);
+}
+
+async function loadCours(filename) {
+    const res = await fetch("cours/" + filename);
+    const data = await res.json();
+    vocab = data.vocab;
+
+    shuffle(vocab);
+
+    index = 0;
+    flipped = false;
+    correctCount = 0;
+
+    applyFilters();
+}
+
+function updateCounter() {
+    document.getElementById("counter").textContent =
+        `${filtered.length} mot(s) – ${correctCount} correct(s)`;
+}
+
+function applyFilters() {
+    const domain = document.getElementById("domainFilter").value;
+    const type = document.getElementById("typeFilter").value;
+
+    filtered = vocab.filter(item =>
+        (domain === "all" || item.domain === domain) &&
+        (type === "all" || item.type === type)
+    );
+
+    shuffle(filtered);
+
+    index = 0;
+    flipped = false;
+    updateCounter();
+    renderCard();
+}
+
+function renderCard() {
+    const card = document.getElementById("card");
+    const showSentences = document.getElementById("showSentences").checked;
+
+    if (filtered.length === 0) {
+        card.innerHTML = "<div>🎉 Tous les mots de ce cours sont maîtrisés.</div>";
+        return;
+    }
+
+    const item = filtered[index];
+
+    const front = `
+        <div class="type-badge">${item.type}</div>
+        <div class="nl">${item.nl}</div>
+        ${showSentences ? `<div class="sentence">${item.example_nl}</div>` : ""}
+    `;
+
+    const back = `
+        <div class="type-badge">${item.type}</div>
+        <div class="fr">${item.fr}</div>
+        ${showSentences ? `<div class="sentence">${item.example_fr}</div>` : ""}
+    `;
+
+    card.innerHTML = flipped ? back : front;
+}
+
+document.getElementById("card").addEventListener("click", () => {
+    flipped = !flipped;
+    renderCard();
+});
+
+document.getElementById("nextBtn").addEventListener("click", () => {
+    if (filtered.length === 0) return;
+    index = (index + 1) % filtered.length;
+    flipped = false;
+    renderCard();
+});
+
+document.getElementById("prevBtn").addEventListener("click", () => {
+    if (filtered.length === 0) return;
+    index = (index - 1 + filtered.length) % filtered.length;
+    flipped = false;
+    renderCard();
+});
+
+document.getElementById("correctBtn").addEventListener("click", () => {
+    if (filtered.length === 0) return;
+
+    filtered.splice(index, 1);
+    correctCount++;
+
+    if (index >= filtered.length) index = 0;
+
+    flipped = false;
+    updateCounter();
+    renderCard();
+});
+
+document.getElementById("incorrectBtn").addEventListener("click", () => {
+    if (filtered.length === 0) return;
+    index = (index + 1) % filtered.length;
+    flipped = false;
+    renderCard();
+});
+
+document.getElementById("coursSelect").addEventListener("change", e => {
+    loadCours(e.target.value);
+});
+
+document.getElementById("domainFilter").addEventListener("change", applyFilters);
+document.getElementById("typeFilter").addEventListener("change", applyFilters);
+document.getElementById("showSentences").addEventListener("change", renderCard);
+
+loadCoursList();
+</script>
+
+</body>
+</html>

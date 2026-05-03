@@ -1,0 +1,1197 @@
+{
+  "vocab": [
+    {
+      "nl": "bespreken",
+      "fr": "discuter",
+      "type": "verb",
+      "domain": "meeting",
+      "context": "Utilisé en réunion pour discuter d’un point, d’un sujet ou d’une décision.",
+      "example_nl": "We moeten dit punt bespreken tijdens de vergadering.",
+      "example_fr": "Nous devons discuter de ce point pendant la réunion."
+    },
+    {
+      "nl": "verduidelijken",
+      "fr": "clarifier",
+      "type": "verb",
+      "domain": "meeting",
+      "context": "Employé lorsqu’un élément n’est pas clair et nécessite une explication supplémentaire.",
+      "example_nl": "Kan je dit even verduidelijken voor het team?",
+      "example_fr": "Peux-tu clarifier cela pour l’équipe ?"
+    },
+    {
+      "nl": "voorstellen",
+      "fr": "proposer",
+      "type": "verb",
+      "domain": "meeting",
+      "context": "Utilisé pour présenter une idée, une solution ou une approche.",
+      "example_nl": "Ik wil een alternatief voorstel doen.",
+      "example_fr": "Je voudrais faire une proposition alternative."
+    },
+    {
+      "nl": "afstemmen",
+      "fr": "aligner",
+      "type": "verb",
+      "domain": "meeting",
+      "context": "Utilisé pour s’assurer que toutes les parties sont alignées sur un point.",
+      "example_nl": "Laten we onze verwachtingen afstemmen.",
+      "example_fr": "Alignons nos attentes."
+    },
+    {
+      "nl": "beslissen",
+      "fr": "décider",
+      "type": "verb",
+      "domain": "meeting",
+      "context": "Employé lorsqu’une décision doit être prise pendant une réunion.",
+      "example_nl": "We moeten vandaag een beslissing nemen.",
+      "example_fr": "Nous devons prendre une décision aujourd’hui."
+    },
+    {
+      "nl": "noteren",
+      "fr": "noter",
+      "type": "verb",
+      "domain": "meeting",
+      "context": "Utilisé pour indiquer qu’un point doit être écrit ou enregistré.",
+      "example_nl": "Kan je dit in de notulen noteren?",
+      "example_fr": "Peux-tu noter cela dans le compte rendu ?"
+    },
+    {
+      "nl": "opvolgen",
+      "fr": "faire le suivi",
+      "type": "verb",
+      "domain": "meeting",
+      "context": "Employé pour indiquer qu’une action doit être suivie après la réunion.",
+      "example_nl": "Ik zal dit punt verder opvolgen.",
+      "example_fr": "Je vais assurer le suivi de ce point."
+    },
+    {
+      "nl": "overleggen",
+      "fr": "se concerter",
+      "type": "verb",
+      "domain": "meeting",
+      "context": "Utilisé pour indiquer qu’une discussion interne est nécessaire.",
+      "example_nl": "We moeten intern even overleggen.",
+      "example_fr": "Nous devons nous concerter en interne."
+    },
+    {
+      "nl": "communiceren",
+      "fr": "communiquer",
+      "type": "verb",
+      "domain": "meeting",
+      "context": "Employé pour indiquer qu’une information doit être transmise.",
+      "example_nl": "We zullen dit duidelijk communiceren naar alle teams.",
+      "example_fr": "Nous communiquerons cela clairement à toutes les équipes."
+    },
+    {
+      "nl": "duidelijk",
+      "fr": "clair",
+      "type": "adj",
+      "domain": "meeting",
+      "context": "Utilisé pour indiquer qu’une information est compréhensible.",
+      "example_nl": "De uitleg was heel duidelijk.",
+      "example_fr": "L’explication était très claire."
+    },
+
+    {
+      "nl": "belangrijk",
+      "fr": "important",
+      "type": "adj",
+      "domain": "meeting",
+      "context": "Employé pour souligner la priorité ou la pertinence d’un point.",
+      "example_nl": "Het is belangrijk dat we dit vandaag bespreken.",
+      "example_fr": "Il est important que nous discutions de cela aujourd’hui."
+    },
+    {
+      "nl": "efficiënt",
+      "fr": "efficace",
+      "type": "adj",
+      "domain": "meeting",
+      "context": "Utilisé pour qualifier une approche ou une réunion productive.",
+      "example_nl": "De vergadering was zeer efficiënt.",
+      "example_fr": "La réunion était très efficace."
+    },
+    {
+      "nl": "relevant",
+      "fr": "pertinent",
+      "type": "adj",
+      "domain": "meeting",
+      "context": "Employé pour indiquer qu’un point est en lien direct avec le sujet.",
+      "example_nl": "Is deze informatie relevant voor de beslissing?",
+      "example_fr": "Cette information est-elle pertinente pour la décision ?"
+    },
+    {
+      "nl": "flexibel",
+      "fr": "flexible",
+      "type": "adj",
+      "domain": "meeting",
+      "context": "Utilisé pour indiquer une capacité d’adaptation dans les décisions.",
+      "example_nl": "We moeten flexibel blijven in onze aanpak.",
+      "example_fr": "Nous devons rester flexibles dans notre approche."
+    },
+    {
+      "nl": "kritisch",
+      "fr": "critique",
+      "type": "adj",
+      "domain": "meeting",
+      "context": "Employé pour indiquer qu’un point est essentiel ou sensible.",
+      "example_nl": "Dit is een kritisch onderdeel van het project.",
+      "example_fr": "C’est un élément critique du projet."
+    },
+    {
+      "nl": "waarschijnlijk",
+      "fr": "probablement",
+      "type": "adv",
+      "domain": "meeting",
+      "context": "Utilisé pour exprimer une estimation ou une probabilité.",
+      "example_nl": "We zullen dit waarschijnlijk volgende week afronden.",
+      "example_fr": "Nous terminerons probablement cela la semaine prochaine."
+    },
+    {
+      "nl": "onmiddellijk",
+      "fr": "immédiatement",
+      "type": "adv",
+      "domain": "meeting",
+      "context": "Employé pour indiquer qu’une action doit être faite sans délai.",
+      "example_nl": "We moeten dit onmiddellijk bespreken.",
+      "example_fr": "Nous devons discuter de cela immédiatement."
+    },
+    {
+      "nl": "tijdig",
+      "fr": "à temps",
+      "type": "adv",
+      "domain": "meeting",
+      "context": "Utilisé pour indiquer qu’une action doit être faite avant une échéance.",
+      "example_nl": "We moeten dit tijdig voorbereiden.",
+      "example_fr": "Nous devons préparer cela à temps."
+    },
+    {
+      "nl": "uiteraard",
+      "fr": "évidemment",
+      "type": "adv",
+      "domain": "meeting",
+      "context": "Employé pour confirmer quelque chose d’attendu ou logique.",
+      "example_nl": "Uiteraard zullen we dit met het team delen.",
+      "example_fr": "Évidemment, nous partagerons cela avec l’équipe."
+    },
+    {
+      "nl": "voorlopig",
+      "fr": "provisoirement",
+      "type": "adv",
+      "domain": "meeting",
+      "context": "Utilisé pour indiquer qu’une décision ou un état est temporaire.",
+      "example_nl": "Voorlopig blijven we bij dit plan.",
+      "example_fr": "Pour l’instant, nous restons sur ce plan."
+    },
+
+    {
+      "nl": "melden",
+      "fr": "signaler",
+      "type": "verb",
+      "domain": "incident",
+      "context": "Utilisé pour signaler un incident ou un problème détecté dans un système ou un service.",
+      "example_nl": "Kan je dit incident meteen melden aan het team?",
+      "example_fr": "Peux-tu signaler cet incident immédiatement à l’équipe ?"
+    },
+    {
+      "nl": "onderzoeken",
+      "fr": "investiguer",
+      "type": "verb",
+      "domain": "incident",
+      "context": "Employé lorsqu’un incident doit être analysé pour en comprendre la cause.",
+      "example_nl": "We moeten dit probleem verder onderzoeken om de oorzaak te vinden.",
+      "example_fr": "Nous devons investiguer ce problème pour en trouver la cause."
+    },
+    {
+      "nl": "analyseren",
+      "fr": "analyser",
+      "type": "verb",
+      "domain": "incident",
+      "context": "Utilisé pour examiner les données ou les logs afin de comprendre un incident.",
+      "example_nl": "We analyseren de logs om te zien wat er precies is gebeurd.",
+      "example_fr": "Nous analysons les logs pour voir ce qui s’est exactement passé."
+    },
+    {
+      "nl": "detecteren",
+      "fr": "détecter",
+      "type": "verb",
+      "domain": "incident",
+      "context": "Employé lorsqu’un système ou une équipe identifie un comportement anormal.",
+      "example_nl": "Het systeem heeft een verdachte activiteit gedetecteerd.",
+      "example_fr": "Le système a détecté une activité suspecte."
+    },
+    {
+      "nl": "blokkeren",
+      "fr": "bloquer",
+      "type": "verb",
+      "domain": "incident",
+      "context": "Utilisé pour empêcher un accès ou une action malveillante.",
+      "example_nl": "We hebben de verdachte verbinding geblokkeerd.",
+      "example_fr": "Nous avons bloqué la connexion suspecte."
+    },
+    {
+      "nl": "herstellen",
+      "fr": "réparer",
+      "type": "verb",
+      "domain": "incident",
+      "context": "Employé pour indiquer qu’un service doit être remis en état après un incident.",
+      "example_nl": "We proberen de dienst zo snel mogelijk te herstellen.",
+      "example_fr": "Nous essayons de rétablir le service le plus rapidement possible."
+    },
+    {
+      "nl": "rapporteren",
+      "fr": "rapporter",
+      "type": "verb",
+      "domain": "incident",
+      "context": "Utilisé pour documenter un incident et informer les parties prenantes.",
+      "example_nl": "We moeten dit incident rapporteren aan het management.",
+      "example_fr": "Nous devons rapporter cet incident à la direction."
+    },
+    {
+      "nl": "mitigeren",
+      "fr": "mitiger",
+      "type": "verb",
+      "domain": "incident",
+      "context": "Employé pour réduire l’impact d’un incident ou d’une vulnérabilité.",
+      "example_nl": "We hebben maatregelen genomen om het risico te mitigeren.",
+      "example_fr": "Nous avons pris des mesures pour mitiger le risque."
+    },
+    {
+      "nl": "authenticeren",
+      "fr": "authentifier",
+      "type": "verb",
+      "domain": "incident",
+      "context": "Utilisé dans les incidents liés à l’accès ou à l’identité.",
+      "example_nl": "Gebruikers moeten zich opnieuw authenticeren na het incident.",
+      "example_fr": "Les utilisateurs doivent s’authentifier à nouveau après l’incident."
+    },
+    {
+      "nl": "autoriseren",
+      "fr": "autoriser",
+      "type": "verb",
+      "domain": "incident",
+      "context": "Employé lorsqu’un incident concerne des droits d’accès incorrects.",
+      "example_nl": "De gebruiker was niet correct geautoriseerd voor deze actie.",
+      "example_fr": "L’utilisateur n’était pas correctement autorisé pour cette action."
+    },
+
+    {
+      "nl": "dringend",
+      "fr": "urgent",
+      "type": "adj",
+      "domain": "incident",
+      "context": "Utilisé pour indiquer qu’un incident nécessite une action immédiate.",
+      "example_nl": "Dit is een dringend incident dat meteen moet worden opgelost.",
+      "example_fr": "C’est un incident urgent qui doit être résolu immédiatement."
+    },
+    {
+      "nl": "ernstig",
+      "fr": "sérieux",
+      "type": "adj",
+      "domain": "incident",
+      "context": "Employé pour qualifier un incident à fort impact.",
+      "example_nl": "Het is een ernstig probleem dat prioriteit krijgt.",
+      "example_fr": "C’est un problème sérieux qui devient prioritaire."
+    },
+    {
+      "nl": "onveilig",
+      "fr": "non sécurisé",
+      "type": "adj",
+      "domain": "incident",
+      "context": "Utilisé pour indiquer qu’un système ou un comportement présente un risque.",
+      "example_nl": "De configuratie was onveilig en moest worden aangepast.",
+      "example_fr": "La configuration n’était pas sécurisée et devait être corrigée."
+    },
+    {
+      "nl": "gevoelig",
+      "fr": "sensible",
+      "type": "adj",
+      "domain": "incident",
+      "context": "Employé pour parler de données ou d’informations critiques.",
+      "example_nl": "We moeten voorzichtig omgaan met gevoelige gegevens.",
+      "example_fr": "Nous devons manipuler les données sensibles avec précaution."
+    },
+    {
+      "nl": "tijdelijk",
+      "fr": "temporairement",
+      "type": "adv",
+      "domain": "incident",
+      "context": "Utilisé pour indiquer qu’une mesure est appliquée pour une courte durée.",
+      "example_nl": "De dienst is tijdelijk niet beschikbaar.",
+      "example_fr": "Le service n’est temporairement pas disponible."
+    },
+    {
+      "nl": "permanent",
+      "fr": "de manière permanente",
+      "type": "adv",
+      "domain": "incident",
+      "context": "Employé pour indiquer qu’une mesure restera en place.",
+      "example_nl": "De wijziging wordt permanent toegepast.",
+      "example_fr": "La modification sera appliquée de manière permanente."
+    },
+    {
+      "nl": "automatisch",
+      "fr": "automatiquement",
+      "type": "adv",
+      "domain": "incident",
+      "context": "Utilisé pour indiquer qu’une action est effectuée sans intervention humaine.",
+      "example_nl": "Het systeem blokkeert automatisch verdachte activiteiten.",
+      "example_fr": "Le système bloque automatiquement les activités suspectes."
+    },
+    {
+      "nl": "handmatig",
+      "fr": "manuellement",
+      "type": "adv",
+      "domain": "incident",
+      "context": "Employé lorsqu’une action doit être effectuée par un opérateur.",
+      "example_nl": "We moeten de configuratie handmatig aanpassen.",
+      "example_fr": "Nous devons modifier la configuration manuellement."
+    },
+    {
+      "nl": "extern",
+      "fr": "en externe",
+      "type": "adv",
+      "domain": "incident",
+      "context": "Utilisé pour indiquer qu’un incident implique un fournisseur ou un partenaire.",
+      "example_nl": "Het probleem moet extern worden onderzocht.",
+      "example_fr": "Le problème doit être analysé en externe."
+    },
+    {
+      "nl": "intern",
+      "fr": "en interne",
+      "type": "adv",
+      "domain": "incident",
+      "context": "Employé pour indiquer qu’un incident doit être traité par les équipes internes.",
+      "example_nl": "We lossen dit incident intern op.",
+      "example_fr": "Nous résolvons cet incident en interne."
+    },
+    {
+      "nl": "installeren",
+      "fr": "installer",
+      "type": "verb",
+      "domain": "it",
+      "context": "Utilisé pour indiquer qu’un logiciel, un système ou un composant doit être installé.",
+      "example_nl": "We moeten de nieuwe software vandaag nog installeren.",
+      "example_fr": "Nous devons installer le nouveau logiciel aujourd’hui."
+    },
+    {
+      "nl": "configureren",
+      "fr": "configurer",
+      "type": "verb",
+      "domain": "it",
+      "context": "Employé lorsqu’un système ou un service doit être paramétré.",
+      "example_nl": "Ik zal de server opnieuw configureren.",
+      "example_fr": "Je vais reconfigurer le serveur."
+    },
+    {
+      "nl": "beheren",
+      "fr": "gérer",
+      "type": "verb",
+      "domain": "it",
+      "context": "Utilisé pour parler de la gestion quotidienne des systèmes et services IT.",
+      "example_nl": "We beheren meer dan honderd servers.",
+      "example_fr": "Nous gérons plus de cent serveurs."
+    },
+    {
+      "nl": "updaten",
+      "fr": "mettre à jour",
+      "type": "verb",
+      "domain": "it",
+      "context": "Employé pour indiquer qu’un système doit recevoir une mise à jour.",
+      "example_nl": "De applicatie moet dringend worden geüpdatet.",
+      "example_fr": "L’application doit être mise à jour de toute urgence."
+    },
+    {
+      "nl": "patchen",
+      "fr": "patcher",
+      "type": "verb",
+      "domain": "it",
+      "context": "Utilisé pour appliquer des correctifs de sécurité ou de stabilité.",
+      "example_nl": "We patchen alle systemen deze nacht.",
+      "example_fr": "Nous patchons tous les systèmes cette nuit."
+    },
+    {
+      "nl": "herstarten",
+      "fr": "redémarrer",
+      "type": "verb",
+      "domain": "it",
+      "context": "Employé lorsqu’un service ou un serveur doit être relancé.",
+      "example_nl": "Kan je de database server herstarten?",
+      "example_fr": "Peux-tu redémarrer le serveur de base de données ?"
+    },
+    {
+      "nl": "migreren",
+      "fr": "migrer",
+      "type": "verb",
+      "domain": "it",
+      "context": "Utilisé pour déplacer des données ou services vers une nouvelle plateforme.",
+      "example_nl": "We migreren de applicatie naar een nieuwe omgeving.",
+      "example_fr": "Nous migrons l’application vers un nouvel environnement."
+    },
+    {
+      "nl": "integreren",
+      "fr": "intégrer",
+      "type": "verb",
+      "domain": "it",
+      "context": "Employé lorsqu’un système doit fonctionner avec un autre.",
+      "example_nl": "De nieuwe module wordt geïntegreerd met het bestaande systeem.",
+      "example_fr": "Le nouveau module est intégré au système existant."
+    },
+    {
+      "nl": "optimaliseren",
+      "fr": "optimiser",
+      "type": "verb",
+      "domain": "it",
+      "context": "Utilisé pour améliorer les performances d’un système.",
+      "example_nl": "We moeten de databaseprestaties optimaliseren.",
+      "example_fr": "Nous devons optimiser les performances de la base de données."
+    },
+    {
+      "nl": "automatiseren",
+      "fr": "automatiser",
+      "type": "verb",
+      "domain": "it",
+      "context": "Employé pour réduire les tâches manuelles via des scripts ou outils.",
+      "example_nl": "We automatiseren het deploymentproces.",
+      "example_fr": "Nous automatisons le processus de déploiement."
+    },
+
+    {
+      "nl": "stabiel",
+      "fr": "stable",
+      "type": "adj",
+      "domain": "it",
+      "context": "Utilisé pour indiquer qu’un système fonctionne correctement sans interruption.",
+      "example_nl": "De nieuwe versie is veel stabieler.",
+      "example_fr": "La nouvelle version est beaucoup plus stable."
+    },
+    {
+      "nl": "onstabiel",
+      "fr": "instable",
+      "type": "adj",
+      "domain": "it",
+      "context": "Employé lorsqu’un système présente des interruptions ou des erreurs fréquentes.",
+      "example_nl": "De verbinding is momenteel onstabiel.",
+      "example_fr": "La connexion est actuellement instable."
+    },
+    {
+      "nl": "veilig",
+      "fr": "sécurisé",
+      "type": "adj",
+      "domain": "it",
+      "context": "Utilisé pour indiquer qu’un système respecte les normes de sécurité.",
+      "example_nl": "De nieuwe configuratie is veel veiliger.",
+      "example_fr": "La nouvelle configuration est beaucoup plus sécurisée."
+    },
+    {
+      "nl": "compatibel",
+      "fr": "compatible",
+      "type": "adj",
+      "domain": "it",
+      "context": "Employé pour indiquer qu’un logiciel fonctionne avec un autre.",
+      "example_nl": "Is deze versie compatibel met Windows 11?",
+      "example_fr": "Cette version est-elle compatible avec Windows 11 ?"
+    },
+    {
+      "nl": "complex",
+      "fr": "complexe",
+      "type": "adj",
+      "domain": "it",
+      "context": "Utilisé pour décrire un système difficile à comprendre ou à maintenir.",
+      "example_nl": "Het systeem is vrij complex om te beheren.",
+      "example_fr": "Le système est assez complexe à gérer."
+    },
+
+    {
+      "nl": "volledig",
+      "fr": "complètement",
+      "type": "adv",
+      "domain": "it",
+      "context": "Employé pour indiquer qu’une action est effectuée entièrement.",
+      "example_nl": "Het systeem is volledig geüpdatet.",
+      "example_fr": "Le système est complètement mis à jour."
+    },
+    {
+      "nl": "gedeeltelijk",
+      "fr": "partiellement",
+      "type": "adv",
+      "domain": "it",
+      "context": "Utilisé pour indiquer qu’une action n’a été effectuée qu’en partie.",
+      "example_nl": "De migratie is slechts gedeeltelijk voltooid.",
+      "example_fr": "La migration n’est que partiellement terminée."
+    },
+    {
+      "nl": "efficiënt",
+      "fr": "efficacement",
+      "type": "adv",
+      "domain": "it",
+      "context": "Employé pour indiquer qu’une tâche est effectuée de manière optimale.",
+      "example_nl": "Het script werkt zeer efficiënt.",
+      "example_fr": "Le script fonctionne très efficacement."
+    },
+    {
+      "nl": "proactief",
+      "fr": "de manière proactive",
+      "type": "adv",
+      "domain": "it",
+      "context": "Utilisé pour indiquer qu’une action est prise avant qu’un problème n’apparaisse.",
+      "example_nl": "We monitoren het systeem proactief.",
+      "example_fr": "Nous surveillons le système de manière proactive."
+    },
+    {
+      "nl": "structureel",
+      "fr": "structurellement",
+      "type": "adv",
+      "domain": "it",
+      "context": "Employé pour indiquer qu’un problème revient régulièrement.",
+      "example_nl": "Dit is een structureel probleem dat moet worden opgelost.",
+      "example_fr": "C’est un problème structurel qui doit être résolu."
+    },
+
+    {
+      "nl": "plannen",
+      "fr": "planifier",
+      "type": "verb",
+      "domain": "project",
+      "context": "Utilisé pour définir les étapes, les ressources et les délais d’un projet.",
+      "example_nl": "We moeten de volgende fase van het project plannen.",
+      "example_fr": "Nous devons planifier la prochaine phase du projet."
+    },
+    {
+      "nl": "organiseren",
+      "fr": "organiser",
+      "type": "verb",
+      "domain": "project",
+      "context": "Employé pour structurer les tâches, les réunions ou les ressources.",
+      "example_nl": "Ik zal de workshop voor het team organiseren.",
+      "example_fr": "Je vais organiser l’atelier pour l’équipe."
+    },
+    {
+      "nl": "coördineren",
+      "fr": "coordonner",
+      "type": "verb",
+      "domain": "project",
+      "context": "Utilisé pour synchroniser les actions entre plusieurs équipes ou parties prenantes.",
+      "example_nl": "We moeten onze activiteiten beter coördineren.",
+      "example_fr": "Nous devons mieux coordonner nos activités."
+    },
+    {
+      "nl": "opleveren",
+      "fr": "livrer",
+      "type": "verb",
+      "domain": "project",
+      "context": "Employé pour indiquer qu’un livrable doit être remis.",
+      "example_nl": "Het team zal het eindrapport vrijdag opleveren.",
+      "example_fr": "L’équipe livrera le rapport final vendredi."
+    },
+    {
+      "nl": "bijsturen",
+      "fr": "ajuster",
+      "type": "verb",
+      "domain": "project",
+      "context": "Utilisé lorsqu’un projet doit être réorienté ou corrigé.",
+      "example_nl": "We moeten onze planning een beetje bijsturen.",
+      "example_fr": "Nous devons ajuster légèrement notre planning."
+    },
+    {
+      "nl": "documenteren",
+      "fr": "documenter",
+      "type": "verb",
+      "domain": "project",
+      "context": "Employé pour rédiger ou mettre à jour la documentation du projet.",
+      "example_nl": "Kan je deze wijziging documenteren?",
+      "example_fr": "Peux-tu documenter cette modification ?"
+    },
+    {
+      "nl": "implementeren",
+      "fr": "implémenter",
+      "type": "verb",
+      "domain": "project",
+      "context": "Utilisé pour déployer une solution ou un changement dans un projet.",
+      "example_nl": "We implementeren de nieuwe functionaliteit volgende week.",
+      "example_fr": "Nous implémentons la nouvelle fonctionnalité la semaine prochaine."
+    },
+    {
+      "nl": "afronden",
+      "fr": "clôturer",
+      "type": "verb",
+      "domain": "project",
+      "context": "Employé pour terminer une tâche ou un projet.",
+      "example_nl": "We ronden deze fase vandaag af.",
+      "example_fr": "Nous clôturons cette phase aujourd’hui."
+    },
+    {
+      "nl": "budgetteren",
+      "fr": "budgétiser",
+      "type": "verb",
+      "domain": "project",
+      "context": "Utilisé pour définir ou ajuster le budget d’un projet.",
+      "example_nl": "We moeten de kosten voor dit project opnieuw budgetteren.",
+      "example_fr": "Nous devons rebudgétiser les coûts de ce projet."
+    },
+    {
+      "nl": "strategisch",
+      "fr": "stratégique",
+      "type": "adj",
+      "domain": "project",
+      "context": "Employé pour qualifier une décision ou un objectif important pour l’organisation.",
+      "example_nl": "Dit is een strategische keuze voor het bedrijf.",
+      "example_fr": "C’est un choix stratégique pour l’entreprise."
+    },
+    {
+      "nl": "operationeel",
+      "fr": "opérationnel",
+      "type": "adj",
+      "domain": "project",
+      "context": "Utilisé pour parler des aspects pratiques et quotidiens d’un projet.",
+      "example_nl": "We moeten de operationele impact evalueren.",
+      "example_fr": "Nous devons évaluer l’impact opérationnel."
+    },
+    {
+      "nl": "realistisch",
+      "fr": "réaliste",
+      "type": "adj",
+      "domain": "project",
+      "context": "Employé pour évaluer la faisabilité d’un planning ou d’un objectif.",
+      "example_nl": "Is deze deadline realistisch?",
+      "example_fr": "Ce délai est-il réaliste ?"
+    },
+    {
+      "nl": "ambitieus",
+      "fr": "ambitieux",
+      "type": "adj",
+      "domain": "project",
+      "context": "Utilisé pour qualifier un objectif difficile mais motivant.",
+      "example_nl": "Het is een ambitieus project, maar haalbaar.",
+      "example_fr": "C’est un projet ambitieux, mais faisable."
+    },
+    {
+      "nl": "haalbaar",
+      "fr": "faisable",
+      "type": "adj",
+      "domain": "project",
+      "context": "Employé pour indiquer qu’un objectif peut être atteint.",
+      "example_nl": "De planning is haalbaar als iedereen meewerkt.",
+      "example_fr": "Le planning est faisable si tout le monde collabore."
+    },
+    {
+      "nl": "meetbaar",
+      "fr": "mesurable",
+      "type": "adj",
+      "domain": "project",
+      "context": "Utilisé pour définir des objectifs quantifiables.",
+      "example_nl": "We moeten meetbare KPI’s definiëren.",
+      "example_fr": "Nous devons définir des KPI mesurables."
+    },
+    {
+      "nl": "geleidelijk",
+      "fr": "progressivement",
+      "type": "adv",
+      "domain": "project",
+      "context": "Employé pour indiquer qu’un changement se fait étape par étape.",
+      "example_nl": "We voeren de nieuwe functies geleidelijk in.",
+      "example_fr": "Nous introduisons les nouvelles fonctionnalités progressivement."
+    },
+    {
+      "nl": "zorgvuldig",
+      "fr": "soigneusement",
+      "type": "adv",
+      "domain": "project",
+      "context": "Utilisé pour indiquer qu’une tâche doit être faite avec précision.",
+      "example_nl": "We moeten de resultaten zorgvuldig controleren.",
+      "example_fr": "Nous devons vérifier les résultats soigneusement."
+    },
+    {
+      "nl": "consistent",
+      "fr": "de manière cohérente",
+      "type": "adv",
+      "domain": "project",
+      "context": "Employé pour indiquer qu’une approche doit rester uniforme.",
+      "example_nl": "Het team moet de richtlijnen consistent volgen.",
+      "example_fr": "L’équipe doit suivre les directives de manière cohérente."
+    },
+
+    {
+      "nl": "informeren",
+      "fr": "informer",
+      "type": "verb",
+      "domain": "email",
+      "context": "Utilisé pour transmettre une information par écrit.",
+      "example_nl": "Ik zal je per mail informeren over de volgende stappen.",
+      "example_fr": "Je t’informerai par email des prochaines étapes."
+    },
+    {
+      "nl": "bevestigen",
+      "fr": "confirmer",
+      "type": "verb",
+      "domain": "email",
+      "context": "Employé pour valider une décision, une réunion ou une action.",
+      "example_nl": "Kan je de afspraak bevestigen?",
+      "example_fr": "Peux-tu confirmer le rendez-vous ?"
+    },
+    {
+      "nl": "aanvragen",
+      "fr": "demander",
+      "type": "verb",
+      "domain": "email",
+      "context": "Utilisé pour formuler une demande formelle.",
+      "example_nl": "Ik wil graag extra informatie aanvragen.",
+      "example_fr": "Je voudrais demander des informations supplémentaires."
+    },
+    {
+      "nl": "beantwoorden",
+      "fr": "répondre",
+      "type": "verb",
+      "domain": "email",
+      "context": "Employé pour répondre à un email reçu.",
+      "example_nl": "Ik zal je bericht straks beantwoorden.",
+      "example_fr": "Je répondrai à ton message tout à l’heure."
+    },
+    {
+      "nl": "delen",
+      "fr": "partager",
+      "type": "verb",
+      "domain": "email",
+      "context": "Utilisé pour envoyer un document ou une information.",
+      "example_nl": "Ik zal het document met je delen.",
+      "example_fr": "Je partagerai le document avec toi."
+    },
+    {
+      "nl": "toevoegen",
+      "fr": "ajouter",
+      "type": "verb",
+      "domain": "email",
+      "context": "Employé pour joindre un fichier ou ajouter une personne en copie.",
+      "example_nl": "Ik heb het bestand als bijlage toegevoegd.",
+      "example_fr": "J’ai ajouté le fichier en pièce jointe."
+    },
+    {
+      "nl": "verwijderen",
+      "fr": "supprimer",
+      "type": "verb",
+      "domain": "email",
+      "context": "Utilisé pour retirer un élément ou corriger un envoi.",
+      "example_nl": "Kan je mijn naam uit de lijst verwijderen?",
+      "example_fr": "Peux-tu supprimer mon nom de la liste ?"
+    },
+    {
+      "nl": "vertrouwelijk",
+      "fr": "confidentiel",
+      "type": "adj",
+      "domain": "email",
+      "context": "Employé pour indiquer qu’un message contient des informations sensibles.",
+      "example_nl": "Deze informatie is vertrouwelijk, gelieve dit niet verder te verspreiden.",
+      "example_fr": "Cette information est confidentielle, merci de ne pas la diffuser."
+    },
+    {
+      "nl": "professioneel",
+      "fr": "professionnel",
+      "type": "adj",
+      "domain": "email",
+      "context": "Utilisé pour qualifier un ton ou une communication appropriée.",
+      "example_nl": "De mail moet professioneel geformuleerd worden.",
+      "example_fr": "L’email doit être formulé de manière professionnelle."
+    },
+    {
+      "nl": "alvast",
+      "fr": "d’avance",
+      "type": "adv",
+      "domain": "email",
+      "context": "Employé pour remercier ou anticiper une action.",
+      "example_nl": "Alvast bedankt voor je reactie.",
+      "example_fr": "Merci d’avance pour ta réponse."
+    },
+    {
+      "nl": "hierbij",
+      "fr": "ci-joint",
+      "type": "adv",
+      "domain": "email",
+      "context": "Utilisé pour introduire une pièce jointe.",
+      "example_nl": "Hierbij vindt u het gevraagde document.",
+      "example_fr": "Veuillez trouver ci-joint le document demandé."
+    },
+    {
+      "nl": "nogmaals",
+      "fr": "encore une fois",
+      "type": "adv",
+      "domain": "email",
+      "context": "Employé pour reformuler ou insister poliment.",
+      "example_nl": "Nogmaals bedankt voor uw hulp.",
+      "example_fr": "Encore une fois merci pour votre aide."
+    },
+    {
+      "nl": "uitgebreid",
+      "fr": "en détail",
+      "type": "adv",
+      "domain": "email",
+      "context": "Utilisé pour indiquer qu’une explication est fournie de manière complète.",
+      "example_nl": "Ik zal het probleem uitgebreid toelichten in mijn mail.",
+      "example_fr": "J’expliquerai le problème en détail dans mon email."
+    },
+
+    {
+      "nl": "aanpassen",
+      "fr": "adapter",
+      "type": "verb",
+      "domain": "project",
+      "context": "Utilisé pour modifier un plan, une configuration ou une approche.",
+      "example_nl": "We moeten onze strategie een beetje aanpassen.",
+      "example_fr": "Nous devons adapter légèrement notre stratégie."
+    },
+    {
+      "nl": "controleren",
+      "fr": "vérifier",
+      "type": "verb",
+      "domain": "project",
+      "context": "Employé pour vérifier un résultat, une donnée ou un document.",
+      "example_nl": "Kan je deze cijfers controleren?",
+      "example_fr": "Peux-tu vérifier ces chiffres ?"
+    },
+    {
+      "nl": "evalueren",
+      "fr": "évaluer",
+      "type": "verb",
+      "domain": "project",
+      "context": "Utilisé pour analyser un résultat ou une situation.",
+      "example_nl": "We moeten de impact van deze wijziging evalueren.",
+      "example_fr": "Nous devons évaluer l’impact de ce changement."
+    },
+    {
+      "nl": "prioriteren",
+      "fr": "prioriser",
+      "type": "verb",
+      "domain": "project",
+      "context": "Employé pour organiser les tâches selon leur importance.",
+      "example_nl": "We moeten deze taken beter prioriteren.",
+      "example_fr": "Nous devons mieux prioriser ces tâches."
+    },
+    {
+      "nl": "goedkeuren",
+      "fr": "approuver",
+      "type": "verb",
+      "domain": "project",
+      "context": "Utilisé pour valider un document, un budget ou une décision.",
+      "example_nl": "Het management moet dit plan nog goedkeuren.",
+      "example_fr": "La direction doit encore approuver ce plan."
+    },
+    {
+      "nl": "uitvoeren",
+      "fr": "exécuter",
+      "type": "verb",
+      "domain": "project",
+      "context": "Employé pour réaliser une tâche ou une action.",
+      "example_nl": "We zullen de update morgen uitvoeren.",
+      "example_fr": "Nous exécuterons la mise à jour demain."
+    },
+    {
+      "nl": "monitoren",
+      "fr": "surveiller",
+      "type": "verb",
+      "domain": "project",
+      "context": "Utilisé pour suivre l’évolution d’un système ou d’un projet.",
+      "example_nl": "We monitoren de prestaties dagelijks.",
+      "example_fr": "Nous surveillons les performances quotidiennement."
+    },
+    {
+      "nl": "testen",
+      "fr": "tester",
+      "type": "verb",
+      "domain": "project",
+      "context": "Employé pour valider le fonctionnement d’un système.",
+      "example_nl": "We moeten de nieuwe module grondig testen.",
+      "example_fr": "Nous devons tester le nouveau module en profondeur."
+    },
+    {
+      "nl": "valideren",
+      "fr": "valider",
+      "type": "verb",
+      "domain": "project",
+      "context": "Utilisé pour confirmer qu’un résultat est correct.",
+      "example_nl": "Kan je deze gegevens valideren?",
+      "example_fr": "Peux-tu valider ces données ?"
+    },
+    {
+      "nl": "opletten",
+      "fr": "faire attention",
+      "type": "verb",
+      "domain": "project",
+      "context": "Employé pour attirer l’attention sur un risque ou un point important.",
+      "example_nl": "We moeten goed opletten voor mogelijke fouten.",
+      "example_fr": "Nous devons faire attention aux erreurs possibles."
+    },
+    {
+      "nl": "aanmoedigen",
+      "fr": "encourager",
+      "type": "verb",
+      "domain": "project",
+      "context": "Utilisé pour motiver une équipe ou un collègue.",
+      "example_nl": "We moeten het team blijven aanmoedigen.",
+      "example_fr": "Nous devons continuer à encourager l’équipe."
+    },
+    {
+      "nl": "vermijden",
+      "fr": "éviter",
+      "type": "verb",
+      "domain": "project",
+      "context": "Employé pour indiquer qu’un risque ou une erreur doit être évité.",
+      "example_nl": "We moeten vertragingen zoveel mogelijk vermijden.",
+      "example_fr": "Nous devons éviter les retards autant que possible."
+    },
+    {
+      "nl": "aanleveren",
+      "fr": "fournir",
+      "type": "verb",
+      "domain": "project",
+      "context": "Utilisé pour remettre un document, une information ou un livrable.",
+      "example_nl": "Kan je de gegevens tegen morgen aanleveren?",
+      "example_fr": "Peux-tu fournir les données pour demain ?"
+    },
+    {
+      "nl": "ondersteunen",
+      "fr": "soutenir",
+      "type": "verb",
+      "domain": "project",
+      "context": "Employé pour indiquer qu’une équipe ou un collègue doit être aidé.",
+      "example_nl": "We zullen je bij deze taak ondersteunen.",
+      "example_fr": "Nous allons te soutenir dans cette tâche."
+    },
+    {
+      "nl": "uitstellen",
+      "fr": "reporter",
+      "type": "verb",
+      "domain": "project",
+      "context": "Utilisé lorsqu’une tâche ou une réunion doit être déplacée.",
+      "example_nl": "We moeten de meeting helaas uitstellen.",
+      "example_fr": "Nous devons malheureusement reporter la réunion."
+    },
+    {
+      "nl": "versnellen",
+      "fr": "accélérer",
+      "type": "verb",
+      "domain": "project",
+      "context": "Employé pour indiquer qu’un processus doit aller plus vite.",
+      "example_nl": "Kunnen we dit proces versnellen?",
+      "example_fr": "Pouvons-nous accélérer ce processus ?"
+    },
+    {
+      "nl": "vertragen",
+      "fr": "ralentir",
+      "type": "verb",
+      "domain": "project",
+      "context": "Utilisé pour indiquer qu’un processus prend plus de temps que prévu.",
+      "example_nl": "Het project begint te vertragen.",
+      "example_fr": "Le projet commence à ralentir."
+    },
+    {
+      "nl": "aanpassen",
+      "fr": "ajuster",
+      "type": "verb",
+      "domain": "project",
+      "context": "Employé pour modifier un plan ou une configuration.",
+      "example_nl": "We moeten de planning licht aanpassen.",
+      "example_fr": "Nous devons ajuster légèrement le planning."
+    },
+    {
+      "nl": "overwegen",
+      "fr": "envisager",
+      "type": "verb",
+      "domain": "project",
+      "context": "Utilisé pour réfléchir à une option ou une solution.",
+      "example_nl": "We overwegen een alternatieve aanpak.",
+      "example_fr": "Nous envisageons une approche alternative."
+    },
+    {
+      "nl": "toelichten",
+      "fr": "expliquer",
+      "type": "verb",
+      "domain": "project",
+      "context": "Employé pour clarifier un point ou une décision.",
+      "example_nl": "Kan je dit punt verder toelichten?",
+      "example_fr": "Peux-tu expliquer ce point plus en détail ?"
+    },
+
+    {
+      "nl": "kritisch",
+      "fr": "critiquement",
+      "type": "adv",
+      "domain": "project",
+      "context": "Utilisé pour indiquer qu’un élément doit être examiné avec attention.",
+      "example_nl": "We moeten deze cijfers kritisch bekijken.",
+      "example_fr": "Nous devons examiner ces chiffres de manière critique."
+    },
+    {
+      "nl": "zorgeloos",
+      "fr": "sans souci",
+      "type": "adv",
+      "domain": "project",
+      "context": "Employé pour indiquer qu’une tâche se déroule sans problème.",
+      "example_nl": "De migratie verliep zorgeloos.",
+      "example_fr": "La migration s’est déroulée sans souci."
+    },
+    {
+      "nl": "voortdurend",
+      "fr": "en continu",
+      "type": "adv",
+      "domain": "project",
+      "context": "Utilisé pour indiquer qu’un suivi permanent est nécessaire.",
+      "example_nl": "We moeten de prestaties voortdurend monitoren.",
+      "example_fr": "Nous devons surveiller les performances en continu."
+    },
+    {
+      "nl": "tijdloos",
+      "fr": "sans limite de temps",
+      "type": "adv",
+      "domain": "project",
+      "context": "Employé pour indiquer qu’une tâche n’a pas de deadline.",
+      "example_nl": "Deze taak is tijdloos, maar toch belangrijk.",
+      "example_fr": "Cette tâche n’a pas de limite de temps, mais reste importante."
+    },
+    {
+      "nl": "uiteindelijk",
+      "fr": "finalement",
+      "type": "adv",
+      "domain": "project",
+      "context": "Utilisé pour indiquer la conclusion d’un processus.",
+      "example_nl": "Uiteindelijk hebben we een goede oplossing gevonden.",
+      "example_fr": "Finalement, nous avons trouvé une bonne solution."
+    },
+
+    {
+      "nl": "opslaan",
+      "fr": "sauvegarder",
+      "type": "verb",
+      "domain": "it",
+      "context": "Utilisé pour enregistrer des données ou un fichier.",
+      "example_nl": "Vergeet niet het document op te slaan.",
+      "example_fr": "N’oublie pas de sauvegarder le document."
+    },
+    {
+      "nl": "herconfigureren",
+      "fr": "reconfigurer",
+      "type": "verb",
+      "domain": "it",
+      "context": "Employé lorsqu’un système doit être configuré à nouveau.",
+      "example_nl": "We moeten de firewall herconfigureren.",
+      "example_fr": "Nous devons reconfigurer le pare-feu."
+    },
+    {
+      "nl": "beveiligen",
+      "fr": "sécuriser",
+      "type": "verb",
+      "domain": "it",
+      "context": "Utilisé pour renforcer la sécurité d’un système.",
+      "example_nl": "We moeten deze server beter beveiligen.",
+      "example_fr": "Nous devons mieux sécuriser ce serveur."
+    },
+    {
+      "nl": "opschonen",
+      "fr": "nettoyer",
+      "type": "verb",
+      "domain": "it",
+      "context": "Employé pour supprimer des fichiers inutiles ou obsolètes.",
+      "example_nl": "We moeten de database opschonen.",
+      "example_fr": "Nous devons nettoyer la base de données."
+    },
+    {
+      "nl": "herstellen",
+      "fr": "restaurer",
+      "type": "verb",
+      "domain": "it",
+      "context": "Utilisé pour remettre un système dans un état antérieur.",
+      "example_nl": "We hebben de back-up succesvol hersteld.",
+      "example_fr": "Nous avons restauré la sauvegarde avec succès."
+    },
+
+    {
+      "nl": "kritiek",
+      "fr": "critique",
+      "type": "adj",
+      "domain": "it",
+      "context": "Employé pour indiquer qu’un système ou un service est vital.",
+      "example_nl": "Dit is een kritiek systeem voor de organisatie.",
+      "example_fr": "C’est un système critique pour l’organisation."
+    },
+    {
+      "nl": "redundant",
+      "fr": "redondant",
+      "type": "adj",
+      "domain": "it",
+      "context": "Utilisé pour indiquer qu’un système dispose d’un backup automatique.",
+      "example_nl": "De infrastructuur is volledig redundant.",
+      "example_fr": "L’infrastructure est entièrement redondante."
+    },
+    {
+      "nl": "foutloos",
+      "fr": "sans erreur",
+      "type": "adj",
+      "domain": "it",
+      "context": "Employé pour indiquer qu’un processus s’est déroulé parfaitement.",
+      "example_nl": "De update verliep foutloos.",
+      "example_fr": "La mise à jour s’est déroulée sans erreur."
+    },
+    {
+      "nl": "onvoldoende",
+      "fr": "insuffisant",
+      "type": "adj",
+      "domain": "it",
+      "context": "Utilisé pour indiquer qu’une ressource ou une capacité manque.",
+      "example_nl": "De server heeft onvoldoende geheugen.",
+      "example_fr": "Le serveur n’a pas assez de mémoire."
+    },
+    {
+      "nl": "aanwezig",
+      "fr": "présent",
+      "type": "adj",
+      "domain": "it",
+      "context": "Employé pour indiquer qu’un élément est disponible ou actif.",
+      "example_nl": "De nodige logs zijn aanwezig.",
+      "example_fr": "Les logs nécessaires sont présents."
+    },
+
+    {
+      "nl": "voornamelijk",
+      "fr": "principalement",
+      "type": "adv",
+      "domain": "it",
+      "context": "Utilisé pour indiquer la majorité d’un comportement ou d’un usage.",
+      "example_nl": "Het probleem komt voornamelijk voor bij oude systemen.",
+      "example_fr": "Le problème apparaît principalement sur les anciens systèmes."
+    },
+    {
+      "nl": "regelmatig",
+      "fr": "régulièrement",
+      "type": "adv",
+      "domain": "it",
+      "context": "Employé pour indiquer qu’une action doit être répétée.",
+      "example_nl": "We moeten de logs regelmatig controleren.",
+      "example_fr": "Nous devons vérifier les logs régulièrement."
+    },
+    {
+      "nl": "voortijdig",
+      "fr": "trop tôt",
+      "type": "adv",
+      "domain": "it",
+      "context": "Utilisé pour indiquer qu’une action a été faite avant le bon moment.",
+      "example_nl": "De server werd voortijdig herstart.",
+      "example_fr": "Le serveur a été redémarré trop tôt."
+    },
+    {
+      "nl": "achteraf",
+      "fr": "après coup",
+      "type": "adv",
+      "domain": "it",
+      "context": "Employé pour indiquer une action ou une analyse après l’événement.",
+      "example_nl": "Achteraf gezien was dit niet de beste oplossing.",
+      "example_fr": "Après coup, ce n’était pas la meilleure solution."
+    },
+    {
+      "nl": "uiteindelijk",
+      "fr": "au final",
+      "type": "adv",
+      "domain": "it",
+      "context": "Utilisé pour indiquer la conclusion d’un processus.",
+      "example_nl": "Uiteindelijk werkte alles zoals verwacht.",
+      "example_fr": "Au final, tout a fonctionné comme prévu."
+    }
+  ]
+}
+
+
