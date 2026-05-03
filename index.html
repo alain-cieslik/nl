@@ -1,521 +1,344 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <title>Vocabulaire NL – Memory Cards</title>
-  <style>
-    :root {
-      --bg: #0f172a;
-      --card-bg: #111827;
-      --card-border: #1f2937;
-      --accent: #38bdf8;
-      --accent-soft: #0ea5e9;
-      --text-main: #e5e7eb;
-      --text-muted: #9ca3af;
-      --danger: #f97373;
-      --radius: 10px;
-      --shadow: 0 10px 25px rgba(0,0,0,0.35);
-    }
+<meta charset="UTF-8">
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    }
+<!-- Optimisation iPhone -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
+<title>NL-FR – Cours hebdomadaires</title>
+
+<style>
+    /* Structure générale */
     body {
-      background: radial-gradient(circle at top, #1f2937 0, #020617 55%, #000 100%);
-      color: var(--text-main);
-      min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      padding: 24px;
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+        margin: 0;
+        padding: env(safe-area-inset-top) 10px env(safe-area-inset-bottom);
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        height: 100dvh; /* corrige la barre du bas Safari */
+        box-sizing: border-box;
     }
 
-    .app {
-      width: 100%;
-      max-width: 1100px;
-    }
-
-    header {
-      margin-bottom: 20px;
-    }
-
-    header h1 {
-      font-size: 1.8rem;
-      margin-bottom: 4px;
-    }
-
-    header p {
-      color: var(--text-muted);
-      font-size: 0.95rem;
-    }
+    h1 { margin: 5px 0 0; font-size: 5vw; }
+    h2 { margin: 0 0 10px; color: #555; font-size: 4vw; }
 
     .controls {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin: 18px 0 10px;
-      align-items: center;
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-bottom: 10px;
     }
 
-    .select-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      align-items: center;
+    select, label {
+        font-size: 4vw;
     }
 
-    label {
-      font-size: 0.85rem;
-      color: var(--text-muted);
+    /* Carte responsive */
+    .card {
+        width: 90%;
+        max-width: 450px;
+        min-height: 30vh;
+        background: white;
+        border-radius: 12px;
+        padding: 20px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+        cursor: pointer;
+        transition: transform 0.2s;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        position: relative;
     }
 
-    select {
-      background: #020617;
-      color: var(--text-main);
-      border-radius: 999px;
-      border: 1px solid #1f2937;
-      padding: 6px 12px;
-      font-size: 0.9rem;
-      outline: none;
+    .card:hover { transform: scale(1.02); }
+
+    .nl { font-size: 8vw; font-weight: bold; color: #003366; }
+    .fr { font-size: 7vw; color: #444; }
+
+    .sentence {
+        font-size: 4vw;
+        color: #666;
+        margin-top: 10px;
+        line-height: 1.4;
+        white-space: pre-line;
     }
 
-    select:focus {
-      border-color: var(--accent);
+    .type-badge {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        background: #003366;
+        color: white;
+        padding: 4px 10px;
+        border-radius: 12px;
+        font-size: 3.5vw;
+        text-transform: uppercase;
+        opacity: 0.85;
+    }
+
+    /* Boutons optimisés iPhone */
+    .nav-buttons, .answer-buttons {
+        margin-top: 10px;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
     }
 
     button {
-      border-radius: 999px;
-      border: 1px solid var(--accent-soft);
-      background: linear-gradient(135deg, #0f172a, #020617);
-      color: var(--accent);
-      padding: 6px 14px;
-      font-size: 0.9rem;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: all 0.15s ease-out;
+        padding: 12px 25px;
+        font-size: 4.5vw;
+        border: none;
+        background: #003366;
+        color: white;
+        border-radius: 8px;
+        cursor: pointer;
+        min-width: 120px;
+        min-height: 44px; /* zone tactile Apple */
     }
 
-    button:hover {
-      background: #020617;
-      box-shadow: 0 0 0 1px rgba(56,189,248,0.4);
-    }
+    button:hover { background: #0055aa; }
 
-    .stats {
-      margin-left: auto;
-      font-size: 0.8rem;
-      color: var(--text-muted);
-    }
+    .correct { background: #2e8b57; }
+    .incorrect { background: #b22222; }
 
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 14px;
-      margin-top: 10px;
-    }
+    /* Mode paysage iPhone */
+    @media (orientation: landscape) {
+        h1 { font-size: 3vw; }
+        h2 { font-size: 2.5vw; }
 
-    .card {
-      perspective: 1000px;
-    }
+        .card {
+            width: 60%;
+            min-height: 40vh;
+        }
 
-    .card-inner {
-      position: relative;
-      width: 100%;
-      padding-top: 70%;
-      transform-style: preserve-3d;
-      transition: transform 0.35s ease;
-      cursor: pointer;
-    }
+        .nl { font-size: 5vw; }
+        .fr { font-size: 4.5vw; }
+        .sentence { font-size: 2.5vw; }
 
-    .card.flipped .card-inner {
-      transform: rotateY(180deg);
+        button {
+            font-size: 2.8vw;
+            padding: 10px 20px;
+        }
     }
-
-    .card-face {
-      position: absolute;
-      inset: 0;
-      border-radius: var(--radius);
-      background: radial-gradient(circle at top left, #1f2937 0, #020617 60%);
-      border: 1px solid var(--card-border);
-      box-shadow: var(--shadow);
-      padding: 12px 12px 10px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      backface-visibility: hidden;
-    }
-
-    .card-face.back {
-      transform: rotateY(180deg);
-    }
-
-    .tag {
-      font-size: 0.7rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--accent);
-      opacity: 0.9;
-    }
-
-    .type {
-      font-size: 0.7rem;
-      color: var(--text-muted);
-    }
-
-    .nl {
-      font-size: 1.1rem;
-      font-weight: 600;
-      margin-top: 6px;
-    }
-
-    .fr {
-      font-size: 0.95rem;
-      color: var(--text-main);
-      margin-top: 4px;
-    }
-
-    .hint {
-      font-size: 0.75rem;
-      color: var(--text-muted);
-      margin-top: 6px;
-    }
-
-    .footer {
-      font-size: 0.7rem;
-      color: var(--text-muted);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-top: 6px;
-    }
-
-    .pill {
-      border-radius: 999px;
-      border: 1px solid #1f2937;
-      padding: 2px 8px;
-      font-size: 0.7rem;
-      color: var(--text-muted);
-    }
-
-    .empty {
-      margin-top: 30px;
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 0.9rem;
-    }
-
-    @media print {
-      body {
-        background: #fff;
-        padding: 0;
-      }
-      .app {
-        max-width: 100%;
-        padding: 10mm;
-      }
-      header, .controls {
-        margin: 0 0 6mm;
-      }
-      button {
-        display: none;
-      }
-      .card-face {
-        box-shadow: none;
-        background: #fff;
-        border-color: #ccc;
-      }
-    }
-  </style>
+</style>
 </head>
+
 <body>
-  <div class="app">
-    <header>
-      <h1>Vocabulaire NL – Memory Cards</h1>
-      <p>Recto : néerlandais • Verso : français • Clique sur une carte pour la retourner.</p>
-    </header>
 
-    <div class="controls">
-      <div class="select-group">
-        <label for="situation">Situation :</label>
-        <select id="situation">
-          <option value="all">Toutes</option>
-          <option value="meeting">Réunion</option>
-          <option value="incident">Incident / SecOps</option>
-          <option value="it">IT & Infrastructure</option>
-          <option value="project">Gestion de projet</option>
-          <option value="email">Emails & communication</option>
-        </select>
-      </div>
+<h1>NL → FR – Cours hebdomadaires</h1>
+<h2 id="counter">0 mot(s)</h2>
 
-      <div class="select-group">
-        <label for="wordType">Type :</label>
-        <select id="wordType">
-          <option value="all">Tous</option>
-          <option value="verb">Verbes</option>
-          <option value="adj">Adjectifs</option>
-          <option value="adv">Adverbes</option>
-        </select>
-      </div>
-
-      <button id="shuffleBtn" type="button">
-        🔀 Mélanger
-      </button>
-
-      <div class="stats" id="stats"></div>
+<div class="controls">
+    <div>
+        <label>Cours :</label>
+        <select id="coursSelect"></select>
     </div>
 
-    <div class="grid" id="grid"></div>
-    <div class="empty" id="empty" style="display:none;">
-      Aucun mot pour ce filtre. Change la situation ou le type.
+    <div>
+        <label>Domaine :</label>
+        <select id="domainFilter">
+            <option value="all">Tous</option>
+            <option value="meeting">Meeting</option>
+            <option value="incident">Incident</option>
+            <option value="it">IT</option>
+            <option value="project">Project</option>
+            <option value="email">Email</option>
+        </select>
     </div>
-  </div>
 
-  <script>
-    const data = [
-      // --- Réunion (meeting) ---
-      { nl: "bespreken", fr: "discuter", type: "verb", situation: "meeting" },
-      { nl: "verduidelijken", fr: "clarifier", type: "verb", situation: "meeting" },
-      { nl: "voorstellen", fr: "proposer", type: "verb", situation: "meeting" },
-      { nl: "afstemmen", fr: "aligner / harmoniser", type: "verb", situation: "meeting" },
-      { nl: "beslissen", fr: "décider", type: "verb", situation: "meeting" },
-      { nl: "noteren", fr: "noter", type: "verb", situation: "meeting" },
-      { nl: "opvolgen", fr: "faire le suivi", type: "verb", situation: "meeting" },
-      { nl: "overleggen", fr: "se concerter", type: "verb", situation: "meeting" },
-      { nl: "communiceren", fr: "communiquer", type: "verb", situation: "meeting" },
+    <div>
+        <label>Type :</label>
+        <select id="typeFilter">
+            <option value="all">Tous</option>
+            <option value="verb">Verbes</option>
+            <option value="adj">Adjectifs</option>
+            <option value="adv">Adverbes</option>
+            <option value="noun">Noms</option>
+        </select>
+    </div>
 
-      { nl: "duidelijk", fr: "clair / clairement", type: "adj", situation: "meeting" },
-      { nl: "belangrijk", fr: "important", type: "adj", situation: "meeting" },
-      { nl: "efficiënt", fr: "efficace / efficacement", type: "adj", situation: "meeting" },
-      { nl: "relevant", fr: "pertinent", type: "adj", situation: "meeting" },
-      { nl: "flexibel", fr: "flexible", type: "adj", situation: "meeting" },
-      { nl: "kritisch", fr: "critique", type: "adj", situation: "meeting" },
+    <div>
+        <label>
+            <input type="checkbox" id="showSentences">
+            Phrases NL/FR
+        </label>
+    </div>
+</div>
 
-      { nl: "waarschijnlijk", fr: "probablement", type: "adv", situation: "meeting" },
-      { nl: "onmiddellijk", fr: "immédiatement", type: "adv", situation: "meeting" },
-      { nl: "tijdig", fr: "à temps", type: "adv", situation: "meeting" },
-      { nl: "uiteraard", fr: "évidemment", type: "adv", situation: "meeting" },
-      { nl: "voorlopig", fr: "provisoirement", type: "adv", situation: "meeting" },
+<div class="card" id="card"></div>
 
-      // --- Incident / SecOps ---
-      { nl: "melden", fr: "signaler / déclarer", type: "verb", situation: "incident" },
-      { nl: "onderzoeken", fr: "investiguer", type: "verb", situation: "incident" },
-      { nl: "analyseren", fr: "analyser", type: "verb", situation: "incident" },
-      { nl: "detecteren", fr: "détecter", type: "verb", situation: "incident" },
-      { nl: "blokkeren", fr: "bloquer", type: "verb", situation: "incident" },
-      { nl: "herstellen", fr: "réparer / restaurer", type: "verb", situation: "incident" },
-      { nl: "rapporteren", fr: "rapporter", type: "verb", situation: "incident" },
-      { nl: "mitigeren", fr: "mitiger", type: "verb", situation: "incident" },
-      { nl: "authenticeren", fr: "authentifier", type: "verb", situation: "incident" },
-      { nl: "autoriseren", fr: "autoriser", type: "verb", situation: "incident" },
+<div class="answer-buttons">
+    <button class="correct" id="correctBtn">Correct</button>
+    <button class="incorrect" id="incorrectBtn">Incorrect</button>
+</div>
 
-      { nl: "kritiek", fr: "critique", type: "adj", situation: "incident" },
-      { nl: "dringend", fr: "urgent", type: "adj", situation: "incident" },
-      { nl: "ernstig", fr: "sérieux", type: "adj", situation: "incident" },
-      { nl: "onstabiel", fr: "instable", type: "adj", situation: "incident" },
-      { nl: "veilig", fr: "sécurisé", type: "adj", situation: "incident" },
-      { nl: "onveilig", fr: "non sécurisé", type: "adj", situation: "incident" },
-      { nl: "beschikbaar", fr: "disponible", type: "adj", situation: "incident" },
-      { nl: "gevoelig", fr: "sensible", type: "adj", situation: "incident" },
+<div class="nav-buttons">
+    <button id="prevBtn">◀ Précédent</button>
+    <button id="nextBtn">Suivant ▶</button>
+</div>
 
-      { nl: "tijdelijk", fr: "temporairement", type: "adv", situation: "incident" },
-      { nl: "permanent", fr: "de manière permanente", type: "adv", situation: "incident" },
-      { nl: "automatisch", fr: "automatiquement", type: "adv", situation: "incident" },
-      { nl: "handmatig", fr: "manuellement", type: "adv", situation: "incident" },
-      { nl: "waarschijnlijk", fr: "probablement", type: "adv", situation: "incident" },
+<script>
+let coursList = [];
+let vocab = [];
+let filtered = [];
+let index = 0;
+let flipped = false;
+let correctCount = 0;
 
-      // --- IT & Infrastructure ---
-      { nl: "installeren", fr: "installer", type: "verb", situation: "it" },
-      { nl: "configureren", fr: "configurer", type: "verb", situation: "it" },
-      { nl: "beheren", fr: "gérer / administrer", type: "verb", situation: "it" },
-      { nl: "updaten", fr: "mettre à jour", type: "verb", situation: "it" },
-      { nl: "patchen", fr: "patcher", type: "verb", situation: "it" },
-      { nl: "herstarten", fr: "redémarrer", type: "verb", situation: "it" },
-      { nl: "migreren", fr: "migrer", type: "verb", situation: "it" },
-      { nl: "integreren", fr: "intégrer", type: "verb", situation: "it" },
-      { nl: "optimaliseren", fr: "optimiser", type: "verb", situation: "it" },
-      { nl: "automatiseren", fr: "automatiser", type: "verb", situation: "it" },
-
-      { nl: "stabiel", fr: "stable", type: "adj", situation: "it" },
-      { nl: "snel", fr: "rapide", type: "adj", situation: "it" },
-      { nl: "langzaam", fr: "lent", type: "adj", situation: "it" },
-      { nl: "compatibel", fr: "compatible", type: "adj", situation: "it" },
-      { nl: "geoptimaliseerd", fr: "optimisé", type: "adj", situation: "it" },
-      { nl: "geautomatiseerd", fr: "automatisé", type: "adj", situation: "it" },
-      { nl: "complex", fr: "complexe", type: "adj", situation: "it" },
-      { nl: "betrouwbaar", fr: "fiable", type: "adj", situation: "it" },
-
-      { nl: "lokaal", fr: "localement", type: "adv", situation: "it" },
-      { nl: "extern", fr: "en externe", type: "adv", situation: "it" },
-      { nl: "intern", fr: "en interne", type: "adv", situation: "it" },
-      { nl: "volledig", fr: "complètement", type: "adv", situation: "it" },
-      { nl: "gedeeltelijk", fr: "partiellement", type: "adv", situation: "it" },
-      { nl: "efficiënt", fr: "efficacement", type: "adv", situation: "it" },
-
-      // --- Gestion de projet ---
-      { nl: "plannen", fr: "planifier", type: "verb", situation: "project" },
-      { nl: "organiseren", fr: "organiser", type: "verb", situation: "project" },
-      { nl: "coördineren", fr: "coordonner", type: "verb", situation: "project" },
-      { nl: "opleveren", fr: "livrer (un livrable)", type: "verb", situation: "project" },
-      { nl: "bijsturen", fr: "ajuster / corriger", type: "verb", situation: "project" },
-      { nl: "documenteren", fr: "documenter", type: "verb", situation: "project" },
-      { nl: "implementeren", fr: "implémenter", type: "verb", situation: "project" },
-      { nl: "afronden", fr: "clôturer", type: "verb", situation: "project" },
-      { nl: "budgetteren", fr: "budgétiser", type: "verb", situation: "project" },
-
-      { nl: "strategisch", fr: "stratégique", type: "adj", situation: "project" },
-      { nl: "operationeel", fr: "opérationnel", type: "adj", situation: "project" },
-      { nl: "realistisch", fr: "réaliste", type: "adj", situation: "project" },
-      { nl: "ambitieus", fr: "ambitieux", type: "adj", situation: "project" },
-      { nl: "haalbaar", fr: "faisable", type: "adj", situation: "project" },
-      { nl: "meetbaar", fr: "mesurable", type: "adj", situation: "project" },
-      { nl: "voorspelbaar", fr: "prévisible", type: "adj", situation: "project" },
-
-      { nl: "proactief", fr: "de manière proactive", type: "adv", situation: "project" },
-      { nl: "structureel", fr: "structurellement", type: "adv", situation: "project" },
-      { nl: "geleidelijk", fr: "progressivement", type: "adv", situation: "project" },
-      { nl: "tijdig", fr: "à temps", type: "adv", situation: "project" },
-      { nl: "zorgvuldig", fr: "soigneusement", type: "adv", situation: "project" },
-      { nl: "consistent", fr: "de manière cohérente", type: "adv", situation: "project" },
-
-      // --- Emails & communication ---
-      { nl: "informeren", fr: "informer", type: "verb", situation: "email" },
-      { nl: "bevestigen", fr: "confirmer", type: "verb", situation: "email" },
-      { nl: "aanvragen", fr: "demander (formel)", type: "verb", situation: "email" },
-      { nl: "beantwoorden", fr: "répondre", type: "verb", situation: "email" },
-      { nl: "delen", fr: "partager", type: "verb", situation: "email" },
-      { nl: "toevoegen", fr: "ajouter", type: "verb", situation: "email" },
-      { nl: "verwijderen", fr: "supprimer", type: "verb", situation: "email" },
-      { nl: "herinneren", fr: "rappeler", type: "verb", situation: "email" },
-      { nl: "verzoeken", fr: "solliciter / demander poliment", type: "verb", situation: "email" },
-
-      { nl: "formeel", fr: "formel", type: "adj", situation: "email" },
-      { nl: "duidelijk", fr: "clair", type: "adj", situation: "email" },
-      { nl: "kort", fr: "court", type: "adj", situation: "email" },
-      { nl: "volledig", fr: "complet", type: "adj", situation: "email" },
-      { nl: "relevant", fr: "pertinent", type: "adj", situation: "email" },
-      { nl: "professioneel", fr: "professionnel", type: "adj", situation: "email" },
-      { nl: "vertrouwelijk", fr: "confidentiel", type: "adj", situation: "email" },
-
-      { nl: "graag", fr: "volontiers", type: "adv", situation: "email" },
-      { nl: "alvast", fr: "d’avance", type: "adv", situation: "email" },
-      { nl: "hierbij", fr: "ci-joint / par la présente", type: "adv", situation: "email" },
-      { nl: "nogmaals", fr: "encore une fois", type: "adv", situation: "email" },
-      { nl: "uitgebreid", fr: "en détail", type: "adv", situation: "email" }
-    ];
-
-    const grid = document.getElementById("grid");
-    const situationSelect = document.getElementById("situation");
-    const typeSelect = document.getElementById("wordType");
-    const shuffleBtn = document.getElementById("shuffleBtn");
-    const stats = document.getElementById("stats");
-    const empty = document.getElementById("empty");
-
-    function shuffle(array) {
-      for (let i = array.length - 1; i > 0; i--) {
+/* Mélange aléatoire */
+function shuffle(array) {
+    for (let i = array.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
         [array[i], array[j]] = [array[j], array[i]];
-      }
     }
+}
 
-    function render() {
-      const situation = situationSelect.value;
-      const wordType = typeSelect.value;
+async function loadCoursList() {
+    const res = await fetch("cours/cours-index.json");
+    const data = await res.json();
+    coursList = data.cours;
 
-      let filtered = data.filter(item => {
-        const okSituation = situation === "all" || item.situation === situation;
-        const okType = wordType === "all" || item.type === wordType;
-        return okSituation && okType;
-      });
+    const select = document.getElementById("coursSelect");
+    select.innerHTML = "";
 
-      grid.innerHTML = "";
-      if (filtered.length === 0) {
-        empty.style.display = "block";
-        stats.textContent = "";
-        return;
-      } else {
-        empty.style.display = "none";
-      }
+    coursList.forEach(file => {
+        const opt = document.createElement("option");
+        opt.value = file;
 
-      stats.textContent = `${filtered.length} cartes`;
+        const match = file.match(/^NL-(\d{4})(\d{2})(\d{2})\.json$/);
 
-      filtered.forEach((item, index) => {
-        const card = document.createElement("div");
-        card.className = "card";
+        if (match) {
+            const yyyy = match[1];
+            const mm = match[2];
+            const dd = match[3];
+            opt.textContent = `Cours du ${dd}/${mm}/${yyyy}`;
+        } else {
+            opt.textContent = file;
+        }
 
-        const inner = document.createElement("div");
-        inner.className = "card-inner";
-
-        const front = document.createElement("div");
-        front.className = "card-face front";
-        front.innerHTML = `
-          <div>
-            <div class="tag">${labelSituation(item.situation)}</div>
-            <div class="type">${labelType(item.type)}</div>
-            <div class="nl">${item.nl}</div>
-          </div>
-          <div class="footer">
-            <span class="hint">Clique pour voir la traduction</span>
-            <span class="pill">NL → FR</span>
-          </div>
-        `;
-
-        const back = document.createElement("div");
-        back.className = "card-face back";
-        back.innerHTML = `
-          <div>
-            <div class="tag">${labelSituation(item.situation)}</div>
-            <div class="type">${labelType(item.type)}</div>
-            <div class="fr">${item.fr}</div>
-          </div>
-          <div class="footer">
-            <span class="hint">Clique pour revenir au néerlandais</span>
-            <span class="pill">FR → NL</span>
-          </div>
-        `;
-
-        inner.appendChild(front);
-        inner.appendChild(back);
-        card.appendChild(inner);
-
-        card.addEventListener("click", () => {
-          card.classList.toggle("flipped");
-        });
-
-        grid.appendChild(card);
-      });
-    }
-
-    function labelSituation(s) {
-      switch (s) {
-        case "meeting": return "Réunion";
-        case "incident": return "Incident / SecOps";
-        case "it": return "IT & Infra";
-        case "project": return "Projet";
-        case "email": return "Email";
-        default: return "";
-      }
-    }
-
-    function labelType(t) {
-      if (t === "verb") return "Verbe";
-      if (t === "adj") return "Adjectif";
-      if (t === "adv") return "Adverbe";
-      return "";
-    }
-
-    situationSelect.addEventListener("change", render);
-    typeSelect.addEventListener("change", render);
-    shuffleBtn.addEventListener("click", () => {
-      shuffle(data);
-      render();
+        select.appendChild(opt);
     });
 
-    shuffle(data);
-    render();
-  </script>
+    loadCours(select.value);
+}
+
+async function loadCours(filename) {
+    const res = await fetch("cours/" + filename);
+    const data = await res.json();
+    vocab = data.vocab;
+
+    shuffle(vocab);
+
+    index = 0;
+    flipped = false;
+    correctCount = 0;
+
+    applyFilters();
+}
+
+function updateCounter() {
+    document.getElementById("counter").textContent =
+        `${filtered.length} mot(s) – ${correctCount} correct(s)`;
+}
+
+function applyFilters() {
+    const domain = document.getElementById("domainFilter").value;
+    const type = document.getElementById("typeFilter").value;
+
+    filtered = vocab.filter(item =>
+        (domain === "all" || item.domain === domain) &&
+        (type === "all" || item.type === type)
+    );
+
+    shuffle(filtered);
+
+    index = 0;
+    flipped = false;
+    updateCounter();
+    renderCard();
+}
+
+function renderCard() {
+    const card = document.getElementById("card");
+    const showSentences = document.getElementById("showSentences").checked;
+
+    if (filtered.length === 0) {
+        card.innerHTML = "<div>🎉 Tous les mots de ce cours sont maîtrisés.</div>";
+        return;
+    }
+
+    const item = filtered[index];
+
+    const front = `
+        <div class="type-badge">${item.type}</div>
+        <div class="nl">${item.nl}</div>
+        ${showSentences ? `<div class="sentence">${item.example_nl}</div>` : ""}
+    `;
+
+    const back = `
+        <div class="type-badge">${item.type}</div>
+        <div class="fr">${item.fr}</div>
+        ${showSentences ? `<div class="sentence">${item.example_fr}</div>` : ""}
+    `;
+
+    card.innerHTML = flipped ? back : front;
+}
+
+document.getElementById("card").addEventListener("click", () => {
+    flipped = !flipped;
+    renderCard();
+});
+
+document.getElementById("nextBtn").addEventListener("click", () => {
+    if (filtered.length === 0) return;
+    index = (index + 1) % filtered.length;
+    flipped = false;
+    renderCard();
+});
+
+document.getElementById("prevBtn").addEventListener("click", () => {
+    if (filtered.length === 0) return;
+    index = (index - 1 + filtered.length) % filtered.length;
+    flipped = false;
+    renderCard();
+});
+
+document.getElementById("correctBtn").addEventListener("click", () => {
+    if (filtered.length === 0) return;
+
+    filtered.splice(index, 1);
+    correctCount++;
+
+    if (index >= filtered.length) index = 0;
+
+    flipped = false;
+    updateCounter();
+    renderCard();
+});
+
+document.getElementById("incorrectBtn").addEventListener("click", () => {
+    if (filtered.length === 0) return;
+    index = (index + 1) % filtered.length;
+    flipped = false;
+    renderCard();
+});
+
+document.getElementById("coursSelect").addEventListener("change", e => {
+    loadCours(e.target.value);
+});
+
+document.getElementById("domainFilter").addEventListener("change", applyFilters);
+document.getElementById("typeFilter").addEventListener("change", applyFilters);
+document.getElementById("showSentences").addEventListener("change", renderCard);
+
+loadCoursList();
+</script>
+
 </body>
 </html>
