@@ -1,0 +1,51 @@
+{
+  "date": "2026-05-03",
+  "title": "Cours du 3 mai 2026",
+  "vocab": [
+    {
+      "nl": "voorbereiden",
+      "fr": "préparer",
+      "type": "verb",
+      "domain": "meeting",
+      "context": "Utilisé pour indiquer qu’un point doit être préparé avant une réunion.",
+      "example_nl": "Kan je de presentatie voor morgen voorbereiden?",
+      "example_fr": "Peux-tu préparer la présentation pour demain ?"
+    },
+    {
+      "nl": "aanpassen",
+      "fr": "adapter",
+      "type": "verb",
+      "domain": "project",
+      "context": "Employé pour modifier un plan ou une configuration.",
+      "example_nl": "We moeten de planning licht aanpassen.",
+      "example_fr": "Nous devons ajuster légèrement le planning."
+    },
+    {
+      "nl": "vertraging",
+      "fr": "retard",
+      "type": "noun",
+      "domain": "project",
+      "context": "Utilisé pour indiquer qu’un projet ou une tâche prend plus de temps que prévu.",
+      "example_nl": "Er is een vertraging in de levering.",
+      "example_fr": "Il y a un retard dans la livraison."
+    },
+    {
+      "nl": "opslaan",
+      "fr": "sauvegarder",
+      "type": "verb",
+      "domain": "it",
+      "context": "Utilisé pour enregistrer des données ou un fichier.",
+      "example_nl": "Vergeet niet het document op te slaan.",
+      "example_fr": "N’oublie pas de sauvegarder le document."
+    },
+    {
+      "nl": "duidelijk",
+      "fr": "clair",
+      "type": "adj",
+      "domain": "meeting",
+      "context": "Utilisé pour indiquer qu’une information est compréhensible.",
+      "example_nl": "De uitleg was heel duidelijk.",
+      "example_fr": "L’explication était très claire."
+    }
+  ]
+}

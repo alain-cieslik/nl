@@ -1,0 +1,725 @@
+{
+  "vocab": [
+  {
+    "nl": "beginnen",
+    "fr": "commencer",
+    "type": "verb",
+    "domain": "meeting",
+    "context": "Pour lancer une réunion ou un point.",
+    "example_nl": "Laten we beginnen met het eerste punt.",
+    "example_fr": "Commençons par le premier point."
+  },
+  {
+    "nl": "uitleggen",
+    "fr": "expliquer",
+    "type": "verb",
+    "domain": "meeting",
+    "context": "Pour clarifier un point ou un problème.",
+    "example_nl": "Kan je dit even uitleggen?",
+    "example_fr": "Peux-tu expliquer cela ?"
+  },
+  {
+    "nl": "herhalen",
+    "fr": "répéter",
+    "type": "verb",
+    "domain": "meeting",
+    "context": "Pour demander de répéter une information.",
+    "example_nl": "Kan je dat herhalen?",
+    "example_fr": "Peux-tu répéter cela ?"
+  },
+  {
+    "nl": "vragen",
+    "fr": "demander",
+    "type": "verb",
+    "domain": "meeting",
+    "context": "Pour poser une question en réunion.",
+    "example_nl": "Mag ik iets vragen?",
+    "example_fr": "Puis-je poser une question ?"
+  },
+  {
+    "nl": "antwoorden",
+    "fr": "répondre",
+    "type": "verb",
+    "domain": "meeting",
+    "context": "Pour répondre à une question.",
+    "example_nl": "Ik zal straks antwoorden.",
+    "example_fr": "Je répondrai tout à l’heure."
+  },
+  {
+    "nl": "voorstellen",
+    "fr": "proposer",
+    "type": "verb",
+    "domain": "meeting",
+    "context": "Pour proposer une idée ou une solution.",
+    "example_nl": "Ik wil een voorstel doen.",
+    "example_fr": "Je voudrais faire une proposition."
+  },
+  {
+    "nl": "samenvatten",
+    "fr": "résumer",
+    "type": "verb",
+    "domain": "meeting",
+    "context": "Pour résumer un point ou une discussion.",
+    "example_nl": "Kan je dit kort samenvatten?",
+    "example_fr": "Peux-tu résumer cela brièvement ?"
+  },
+  {
+    "nl": "afsluiten",
+    "fr": "clôturer",
+    "type": "verb",
+    "domain": "meeting",
+    "context": "Pour terminer une réunion.",
+    "example_nl": "We kunnen de vergadering afsluiten.",
+    "example_fr": "Nous pouvons clôturer la réunion."
+  },
+  {
+    "nl": "plannen",
+    "fr": "planifier",
+    "type": "verb",
+    "domain": "meeting",
+    "context": "Pour fixer une date ou une action.",
+    "example_nl": "Laten we een nieuwe meeting plannen.",
+    "example_fr": "Planifions une nouvelle réunion."
+  },
+  {
+    "nl": "noteren",
+    "fr": "noter",
+    "type": "verb",
+    "domain": "meeting",
+    "context": "Pour écrire un point important.",
+    "example_nl": "Kan je dat noteren?",
+    "example_fr": "Peux-tu noter cela ?"
+  },
+  {
+    "nl": "controleren",
+    "fr": "vérifier",
+    "type": "verb",
+    "domain": "meeting",
+    "context": "Pour vérifier une information ou un document.",
+    "example_nl": "Kan je deze cijfers controleren?",
+    "example_fr": "Peux-tu vérifier ces chiffres ?"
+  },
+  {
+    "nl": "toevoegen",
+    "fr": "ajouter",
+    "type": "verb",
+    "domain": "meeting",
+    "context": "Pour ajouter un point ou une remarque.",
+    "example_nl": "Mag ik iets toevoegen?",
+    "example_fr": "Puis-je ajouter quelque chose ?"
+  },
+  {
+    "nl": "overleggen",
+    "fr": "se concerter",
+    "type": "verb",
+    "domain": "meeting",
+    "context": "Pour discuter brièvement avec quelqu’un.",
+    "example_nl": "We moeten even overleggen.",
+    "example_fr": "Nous devons nous concerter un instant."
+  },
+  {
+    "nl": "afstemmen",
+    "fr": "aligner",
+    "type": "verb",
+    "domain": "meeting",
+    "context": "Pour aligner les attentes ou les actions.",
+    "example_nl": "Laten we onze plannen afstemmen.",
+    "example_fr": "Alignons nos plans."
+  },
+  {
+    "nl": "overwegen",
+    "fr": "envisager",
+    "type": "verb",
+    "domain": "meeting",
+    "context": "Pour réfléchir à une option.",
+    "example_nl": "We kunnen deze oplossing overwegen.",
+    "example_fr": "Nous pouvons envisager cette solution."
+  },
+  {
+    "nl": "bijwerken",
+    "fr": "mettre à jour",
+    "type": "verb",
+    "domain": "meeting",
+    "context": "Pour mettre à jour un document ou un plan.",
+    "example_nl": "Ik zal het document bijwerken.",
+    "example_fr": "Je vais mettre le document à jour."
+  },
+  {
+    "nl": "overlopen",
+    "fr": "passer en revue",
+    "type": "verb",
+    "domain": "meeting",
+    "context": "Pour revoir une liste ou un agenda.",
+    "example_nl": "Laten we de agenda overlopen.",
+    "example_fr": "Passons en revue l’agenda."
+  },
+  {
+    "nl": "opsplitsen",
+    "fr": "diviser",
+    "type": "verb",
+    "domain": "meeting",
+    "context": "Pour diviser une tâche ou un sujet.",
+    "example_nl": "We kunnen dit werk opsplitsen.",
+    "example_fr": "Nous pouvons diviser ce travail."
+  },
+  {
+    "nl": "afspreken",
+    "fr": "convenir",
+    "type": "verb",
+    "domain": "meeting",
+    "context": "Pour convenir d’une action ou d’une date.",
+    "example_nl": "Wat spreken we af?",
+    "example_fr": "De quoi convenons-nous ?"
+  },
+  {
+    "nl": "bespreken",
+    "fr": "discuter",
+    "type": "verb",
+    "domain": "meeting",
+    "context": "Pour discuter d’un point ou d’un problème.",
+    "example_nl": "We moeten dit punt bespreken.",
+    "example_fr": "Nous devons discuter de ce point."
+  },
+  {
+    "nl": "duidelijk",
+    "fr": "clair",
+    "type": "adj",
+    "domain": "meeting",
+    "context": "Pour dire qu’une explication est compréhensible.",
+    "example_nl": "De uitleg was duidelijk.",
+    "example_fr": "L’explication était claire."
+  },
+  {
+    "nl": "onduidelijk",
+    "fr": "pas clair",
+    "type": "adj",
+    "domain": "meeting",
+    "context": "Pour dire qu’un point n’est pas compris.",
+    "example_nl": "Het is nog onduidelijk voor mij.",
+    "example_fr": "Ce n’est pas encore clair pour moi."
+  },
+  {
+    "nl": "belangrijk",
+    "fr": "important",
+    "type": "adj",
+    "domain": "meeting",
+    "context": "Pour insister sur un point essentiel.",
+    "example_nl": "Dit is een belangrijk punt.",
+    "example_fr": "C’est un point important."
+  },
+  {
+    "nl": "handig",
+    "fr": "pratique",
+    "type": "adj",
+    "domain": "meeting",
+    "context": "Pour dire qu’un outil ou une info est utile.",
+    "example_nl": "Dat document is heel handig.",
+    "example_fr": "Ce document est très pratique."
+  },
+  {
+    "nl": "logisch",
+    "fr": "logique",
+    "type": "adj",
+    "domain": "meeting",
+    "context": "Pour dire qu’une décision est cohérente.",
+    "example_nl": "Dat is een logische keuze.",
+    "example_fr": "C’est un choix logique."
+  },
+  {
+    "nl": "mogelijk",
+    "fr": "possible",
+    "type": "adj",
+    "domain": "meeting",
+    "context": "Pour exprimer une possibilité.",
+    "example_nl": "Is het mogelijk om dit vandaag te doen?",
+    "example_fr": "Est-il possible de faire cela aujourd’hui ?"
+  },
+  {
+    "nl": "zeker",
+    "fr": "sûr",
+    "type": "adj",
+    "domain": "meeting",
+    "context": "Pour confirmer quelque chose.",
+    "example_nl": "Ik ben zeker van deze informatie.",
+    "example_fr": "Je suis sûr de cette information."
+  },
+  {
+    "nl": "positief",
+    "fr": "positif",
+    "type": "adj",
+    "domain": "meeting",
+    "context": "Pour exprimer une réaction ou un résultat positif.",
+    "example_nl": "De feedback was positief.",
+    "example_fr": "Le retour était positif."
+  },
+  {
+    "nl": "negatief",
+    "fr": "négatif",
+    "type": "adj",
+    "domain": "meeting",
+    "context": "Pour exprimer un retour ou un résultat négatif.",
+    "example_nl": "De resultaten zijn negatief.",
+    "example_fr": "Les résultats sont négatifs."
+  },
+  {
+    "nl": "praktisch",
+    "fr": "pratique (concret)",
+    "type": "adj",
+    "domain": "meeting",
+    "context": "Pour parler d’aspects concrets.",
+    "example_nl": "We bespreken de praktische details.",
+    "example_fr": "Nous discutons des détails pratiques."
+  },
+  {
+    "nl": "haalbaar",
+    "fr": "faisable",
+    "type": "adj",
+    "domain": "meeting",
+    "context": "Pour dire qu’un objectif peut être atteint.",
+    "example_nl": "Is deze planning haalbaar?",
+    "example_fr": "Ce planning est-il faisable ?"
+  },
+  {
+    "nl": "duurder",
+    "fr": "plus cher",
+    "type": "adj",
+    "domain": "meeting",
+    "context": "Pour comparer des options.",
+    "example_nl": "Deze oplossing is duurder.",
+    "example_fr": "Cette solution est plus chère."
+  },
+  {
+    "nl": "goedkoper",
+    "fr": "moins cher",
+    "type": "adj",
+    "domain": "meeting",
+    "context": "Pour parler d’une option plus économique.",
+    "example_nl": "De tweede optie is goedkoper.",
+    "example_fr": "La deuxième option est moins chère."
+  },
+  {
+    "nl": "volgend",
+    "fr": "suivant",
+    "type": "adj",
+    "domain": "meeting",
+    "context": "Pour parler du point suivant.",
+    "example_nl": "Het volgende punt is belangrijk.",
+    "example_fr": "Le point suivant est important."
+  },
+  {
+    "nl": "vorig",
+    "fr": "précédent",
+    "type": "adj",
+    "domain": "meeting",
+    "context": "Pour revenir à un point précédent.",
+    "example_nl": "In het vorige punt hebben we dat besproken.",
+    "example_fr": "Nous avons discuté de cela au point précédent."
+  },
+  {
+    "nl": "kort",
+    "fr": "court",
+    "type": "adj",
+    "domain": "meeting",
+    "context": "Pour dire qu’une explication ou réunion est brève.",
+    "example_nl": "Ik geef een korte uitleg.",
+    "example_fr": "Je donne une explication courte."
+  },
+  {
+    "nl": "lang",
+    "fr": "long",
+    "type": "adj",
+    "domain": "meeting",
+    "context": "Pour dire qu’une réunion dure longtemps.",
+    "example_nl": "De meeting was te lang.",
+    "example_fr": "La réunion était trop longue."
+  },
+  {
+    "nl": "duidelijker",
+    "fr": "plus clair",
+    "type": "adj",
+    "domain": "meeting",
+    "context": "Pour demander une meilleure explication.",
+    "example_nl": "Kan je dat duidelijker uitleggen?",
+    "example_fr": "Peux-tu expliquer cela plus clairement ?"
+  },
+  {
+    "nl": "volledig",
+    "fr": "complet",
+    "type": "adj",
+    "domain": "meeting",
+    "context": "Pour dire qu’une information est complète.",
+    "example_nl": "We hebben een volledig overzicht nodig.",
+    "example_fr": "Nous avons besoin d’un aperçu complet."
+  },
+  {
+    "nl": "gedeeltelijk",
+    "fr": "partiel",
+    "type": "adj",
+    "domain": "meeting",
+    "context": "Pour dire qu’une information n’est pas complète.",
+    "example_nl": "We hebben slechts gedeeltelijke informatie.",
+    "example_fr": "Nous n’avons que des informations partielles."
+  },
+  {
+    "nl": "de vergadering",
+    "fr": "la réunion",
+    "type": "noun",
+    "domain": "meeting",
+    "context": "Le moment où l’équipe se réunit pour discuter.",
+    "example_nl": "De vergadering begint om tien uur.",
+    "example_fr": "La réunion commence à dix heures."
+  },
+  {
+    "nl": "het punt",
+    "fr": "le point",
+    "type": "noun",
+    "domain": "meeting",
+    "context": "Un élément de l’ordre du jour.",
+    "example_nl": "Het eerste punt is de planning.",
+    "example_fr": "Le premier point est la planification."
+  },
+  {
+    "nl": "de agenda",
+    "fr": "l’ordre du jour",
+    "type": "noun",
+    "domain": "meeting",
+    "context": "La liste des sujets à discuter.",
+    "example_nl": "Staat dit op de agenda?",
+    "example_fr": "Est-ce à l’ordre du jour ?"
+  },
+  {
+    "nl": "de vraag",
+    "fr": "la question",
+    "type": "noun",
+    "domain": "meeting",
+    "context": "Une demande d’information.",
+    "example_nl": "Ik heb een vraag over dit punt.",
+    "example_fr": "J’ai une question sur ce point."
+  },
+  {
+    "nl": "het antwoord",
+    "fr": "la réponse",
+    "type": "noun",
+    "domain": "meeting",
+    "context": "La réponse à une question.",
+    "example_nl": "Ik heb nog geen antwoord.",
+    "example_fr": "Je n’ai pas encore de réponse."
+  },
+  {
+    "nl": "de uitleg",
+    "fr": "l’explication",
+    "type": "noun",
+    "domain": "meeting",
+    "context": "Une clarification donnée pendant la réunion.",
+    "example_nl": "Dank je voor de duidelijke uitleg.",
+    "example_fr": "Merci pour l’explication claire."
+  },
+  {
+    "nl": "de beslissing",
+    "fr": "la décision",
+    "type": "noun",
+    "domain": "meeting",
+    "context": "Une décision prise en réunion.",
+    "example_nl": "We nemen vandaag een beslissing.",
+    "example_fr": "Nous prenons une décision aujourd’hui."
+  },
+  {
+    "nl": "de planning",
+    "fr": "la planification",
+    "type": "noun",
+    "domain": "meeting",
+    "context": "Organisation du travail dans le temps.",
+    "example_nl": "De planning moet worden aangepast.",
+    "example_fr": "La planification doit être ajustée."
+  },
+  {
+    "nl": "het probleem",
+    "fr": "le problème",
+    "type": "noun",
+    "domain": "meeting",
+    "context": "Un point qui pose difficulté.",
+    "example_nl": "We moeten dit probleem bespreken.",
+    "example_fr": "Nous devons discuter de ce problème."
+  },
+  {
+    "nl": "de oplossing",
+    "fr": "la solution",
+    "type": "noun",
+    "domain": "meeting",
+    "context": "Une réponse à un problème.",
+    "example_nl": "We zoeken een goede oplossing.",
+    "example_fr": "Nous cherchons une bonne solution."
+  },
+  {
+    "nl": "de deadline",
+    "fr": "la date limite",
+    "type": "noun",
+    "domain": "meeting",
+    "context": "La date à laquelle quelque chose doit être terminé.",
+    "example_nl": "De deadline is volgende week.",
+    "example_fr": "La date limite est la semaine prochaine."
+  },
+  {
+    "nl": "het document",
+    "fr": "le document",
+    "type": "noun",
+    "domain": "meeting",
+    "context": "Un fichier ou un texte utilisé en réunion.",
+    "example_nl": "Ik stuur het document na de meeting.",
+    "example_fr": "J’envoie le document après la réunion."
+  },
+  {
+    "nl": "de feedback",
+    "fr": "le retour / le feedback",
+    "type": "noun",
+    "domain": "meeting",
+    "context": "Un retour donné sur un travail.",
+    "example_nl": "We geven later feedback.",
+    "example_fr": "Nous donnerons un retour plus tard."
+  },
+  {
+    "nl": "de taak",
+    "fr": "la tâche",
+    "type": "noun",
+    "domain": "meeting",
+    "context": "Un travail à faire.",
+    "example_nl": "Wie neemt deze taak?",
+    "example_fr": "Qui prend cette tâche ?"
+  },
+  {
+    "nl": "het team",
+    "fr": "l’équipe",
+    "type": "noun",
+    "domain": "meeting",
+    "context": "Le groupe de travail.",
+    "example_nl": "Het team werkt goed samen.",
+    "example_fr": "L’équipe travaille bien ensemble."
+  },
+  {
+    "nl": "de update",
+    "fr": "la mise à jour",
+    "type": "noun",
+    "domain": "meeting",
+    "context": "Une information récente.",
+    "example_nl": "Heb je een update voor ons?",
+    "example_fr": "As-tu une mise à jour pour nous ?"
+  },
+  {
+    "nl": "de notulen",
+    "fr": "le compte rendu",
+    "type": "noun",
+    "domain": "meeting",
+    "context": "Le résumé écrit de la réunion.",
+    "example_nl": "Wie maakt de notulen?",
+    "example_fr": "Qui rédige le compte rendu ?"
+  },
+  {
+    "nl": "het overzicht",
+    "fr": "l’aperçu",
+    "type": "noun",
+    "domain": "meeting",
+    "context": "Une vue d’ensemble d’un sujet.",
+    "example_nl": "We hebben een duidelijk overzicht nodig.",
+    "example_fr": "Nous avons besoin d’un aperçu clair."
+  },
+  {
+    "nl": "de afspraak",
+    "fr": "l’accord / le rendez-vous",
+    "type": "noun",
+    "domain": "meeting",
+    "context": "Ce qui est convenu ensemble.",
+    "example_nl": "We hebben een afspraak gemaakt.",
+    "example_fr": "Nous avons conclu un accord."
+  },
+  {
+    "nl": "het voorstel",
+    "fr": "la proposition",
+    "type": "noun",
+    "domain": "meeting",
+    "context": "Une idée ou solution proposée.",
+    "example_nl": "Ik heb een nieuw voorstel.",
+    "example_fr": "J’ai une nouvelle proposition."
+  },
+  {
+    "nl": "nu",
+    "fr": "maintenant",
+    "type": "adv",
+    "domain": "meeting",
+    "context": "Pour indiquer une action immédiate.",
+    "example_nl": "We moeten dit nu bespreken.",
+    "example_fr": "Nous devons discuter de cela maintenant."
+  },
+  {
+    "nl": "straks",
+    "fr": "tout à l’heure",
+    "type": "adv",
+    "domain": "meeting",
+    "context": "Pour indiquer une action plus tard.",
+    "example_nl": "Ik antwoord je straks.",
+    "example_fr": "Je te répondrai tout à l’heure."
+  },
+  {
+    "nl": "opnieuw",
+    "fr": "à nouveau",
+    "type": "adv",
+    "domain": "meeting",
+    "context": "Pour demander de répéter une explication.",
+    "example_nl": "Kan je dat opnieuw uitleggen?",
+    "example_fr": "Peux-tu expliquer cela à nouveau ?"
+  },
+  {
+    "nl": "even",
+    "fr": "un instant",
+    "type": "adv",
+    "domain": "meeting",
+    "context": "Pour demander un court moment.",
+    "example_nl": "Wacht even, ik noteer het.",
+    "example_fr": "Attends un instant, je le note."
+  },
+  {
+    "nl": "nog",
+    "fr": "encore",
+    "type": "adv",
+    "domain": "meeting",
+    "context": "Pour indiquer qu’il reste quelque chose.",
+    "example_nl": "We hebben nog één punt.",
+    "example_fr": "Il nous reste encore un point."
+  },
+  {
+    "nl": "al",
+    "fr": "déjà",
+    "type": "adv",
+    "domain": "meeting",
+    "context": "Pour indiquer qu’une action est déjà faite.",
+    "example_nl": "Ik heb het al gestuurd.",
+    "example_fr": "Je l’ai déjà envoyé."
+  },
+  {
+    "nl": "samen",
+    "fr": "ensemble",
+    "type": "adv",
+    "domain": "meeting",
+    "context": "Pour indiquer une action collective.",
+    "example_nl": "We bekijken dit samen.",
+    "example_fr": "Nous regardons cela ensemble."
+  },
+  {
+    "nl": "dadelijk",
+    "fr": "tout de suite",
+    "type": "adv",
+    "domain": "meeting",
+    "context": "Pour indiquer une action immédiate.",
+    "example_nl": "Ik kom dadelijk terug op dat punt.",
+    "example_fr": "Je reviens sur ce point tout de suite."
+  },
+  {
+    "nl": "misschien",
+    "fr": "peut-être",
+    "type": "adv",
+    "domain": "meeting",
+    "context": "Pour exprimer une incertitude.",
+    "example_nl": "Misschien kunnen we een andere oplossing proberen.",
+    "example_fr": "Peut-être pouvons-nous essayer une autre solution."
+  },
+  {
+    "nl": "waarschijnlijk",
+    "fr": "probablement",
+    "type": "adv",
+    "domain": "meeting",
+    "context": "Pour exprimer une probabilité.",
+    "example_nl": "We zijn waarschijnlijk klaar tegen morgen.",
+    "example_fr": "Nous serons probablement prêts pour demain."
+  },
+  {
+    "nl": "zeker",
+    "fr": "certainement",
+    "type": "adv",
+    "domain": "meeting",
+    "context": "Pour confirmer quelque chose.",
+    "example_nl": "We doen dat zeker vandaag.",
+    "example_fr": "Nous faisons cela aujourd’hui, certainement."
+  },
+  {
+    "nl": "natuurlijk",
+    "fr": "bien sûr",
+    "type": "adv",
+    "domain": "meeting",
+    "context": "Pour confirmer quelque chose d’évident.",
+    "example_nl": "Natuurlijk bespreken we dat punt.",
+    "example_fr": "Bien sûr, nous discutons de ce point."
+  },
+  {
+    "nl": "eventueel",
+    "fr": "éventuellement",
+    "type": "adv",
+    "domain": "meeting",
+    "context": "Pour proposer une possibilité alternative.",
+    "example_nl": "We kunnen eventueel morgen verder werken.",
+    "example_fr": "Nous pouvons éventuellement continuer demain."
+  },
+  {
+    "nl": "voorlopig",
+    "fr": "provisoirement",
+    "type": "adv",
+    "domain": "meeting",
+    "context": "Pour indiquer qu’une décision est temporaire.",
+    "example_nl": "Voorlopig blijven we bij dit plan.",
+    "example_fr": "Pour l’instant, nous restons sur ce plan."
+  },
+  {
+    "nl": "onmiddellijk",
+    "fr": "immédiatement",
+    "type": "adv",
+    "domain": "meeting",
+    "context": "Pour indiquer une action urgente.",
+    "example_nl": "We moeten dit onmiddellijk oplossen.",
+    "example_fr": "Nous devons résoudre cela immédiatement."
+  },
+  {
+    "nl": "tijdig",
+    "fr": "à temps",
+    "type": "adv",
+    "domain": "meeting",
+    "context": "Pour indiquer qu’une action doit être faite avant une échéance.",
+    "example_nl": "We moeten dit tijdig voorbereiden.",
+    "example_fr": "Nous devons préparer cela à temps."
+  },
+  {
+    "nl": "uiteraard",
+    "fr": "évidemment",
+    "type": "adv",
+    "domain": "meeting",
+    "context": "Pour confirmer quelque chose d’attendu.",
+    "example_nl": "Uiteraard sturen we de notulen.",
+    "example_fr": "Évidemment, nous envoyons le compte rendu."
+  },
+  {
+    "nl": "kort",
+    "fr": "brièvement",
+    "type": "adv",
+    "domain": "meeting",
+    "context": "Pour indiquer une explication courte.",
+    "example_nl": "Ik leg het kort uit.",
+    "example_fr": "Je l’explique brièvement."
+  },
+  {
+    "nl": "langzaam",
+    "fr": "lentement",
+    "type": "adv",
+    "domain": "meeting",
+    "context": "Pour demander de parler plus lentement.",
+    "example_nl": "Kan je iets langzamer spreken?",
+    "example_fr": "Peux-tu parler un peu plus lentement ?"
+  },
+  {
+    "nl": "duidelijk",
+    "fr": "clairement",
+    "type": "adv",
+    "domain": "meeting",
+    "context": "Pour demander une explication plus claire.",
+    "example_nl": "Kan je dat duidelijk uitleggen?",
+    "example_fr": "Peux-tu expliquer cela clairement ?"
+  }
+]
+
+}
