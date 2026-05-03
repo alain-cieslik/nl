@@ -2,52 +2,65 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
+
+<!-- Optimisation iPhone -->
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+
 <title>NL-FR – Cours hebdomadaires</title>
+
 <style>
     body {
         font-family: Arial, sans-serif;
         background: #f4f4f4;
         margin: 0;
-        padding: 20px;
+        padding: env(safe-area-inset-top) 10px env(safe-area-inset-bottom);
         text-align: center;
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+        box-sizing: border-box;
     }
 
-    h1 { margin-bottom: 5px; }
-    h2 { margin-top: 0; color: #555; }
+    h1 { margin: 5px 0 0; font-size: 5vw; }
+    h2 { margin: 0 0 10px; color: #555; font-size: 4vw; }
 
     .controls {
         display: flex;
         justify-content: center;
-        gap: 20px;
+        gap: 10px;
         flex-wrap: wrap;
-        margin-bottom: 20px;
+        margin-bottom: 10px;
     }
 
-    select, label { font-size: 16px; }
+    select, label {
+        font-size: 4vw;
+    }
 
+    /* Carte responsive */
     .card {
-        width: 350px;
-        margin: 0 auto;
+        width: 90%;
+        max-width: 450px;
+        min-height: 30vh;
         background: white;
         border-radius: 12px;
-        padding: 30px;
+        padding: 20px;
         box-shadow: 0 2px 6px rgba(0,0,0,0.15);
         cursor: pointer;
         transition: transform 0.2s;
-        min-height: 200px;
+        margin: auto;
         display: flex;
         flex-direction: column;
         justify-content: center;
         position: relative;
     }
 
-    .card:hover { transform: scale(1.03); }
+    .card:hover { transform: scale(1.02); }
 
-    .nl { font-size: 28px; font-weight: bold; color: #003366; }
-    .fr { font-size: 26px; color: #444; }
+    .nl { font-size: 8vw; font-weight: bold; color: #003366; }
+    .fr { font-size: 7vw; color: #444; }
 
     .sentence {
-        font-size: 16px;
+        font-size: 4vw;
         color: #666;
         margin-top: 10px;
         line-height: 1.4;
@@ -62,41 +75,64 @@
         color: white;
         padding: 4px 10px;
         border-radius: 12px;
-        font-size: 14px;
+        font-size: 3.5vw;
         text-transform: uppercase;
         opacity: 0.85;
     }
 
+    /* Boutons optimisés iPhone */
     .nav-buttons, .answer-buttons {
-        margin-top: 20px;
+        margin-top: 10px;
         display: flex;
         justify-content: center;
         gap: 20px;
+        flex-wrap: wrap;
     }
 
     button {
-        padding: 10px 20px;
-        font-size: 16px;
+        padding: 12px 25px;
+        font-size: 4.5vw;
         border: none;
         background: #003366;
         color: white;
-        border-radius: 6px;
+        border-radius: 8px;
         cursor: pointer;
+        min-width: 120px;
     }
 
     button:hover { background: #0055aa; }
 
     .correct { background: #2e8b57; }
     .incorrect { background: #b22222; }
+
+    /* Mode paysage iPhone */
+    @media (orientation: landscape) {
+        h1 { font-size: 3vw; }
+        h2 { font-size: 2.5vw; }
+
+        .card {
+            width: 60%;
+            min-height: 40vh;
+        }
+
+        .nl { font-size: 5vw; }
+        .fr { font-size: 4.5vw; }
+        .sentence { font-size: 2.5vw; }
+
+        button {
+            font-size: 2.8vw;
+            padding: 10px 20px;
+        }
+    }
 </style>
 </head>
+
 <body>
 
 <h1>NL → FR – Cours hebdomadaires</h1>
 <h2 id="counter">0 mot(s)</h2>
 
 <div class="controls">
-
     <div>
         <label>Cours :</label>
         <select id="coursSelect"></select>
@@ -153,6 +189,7 @@ let index = 0;
 let flipped = false;
 let correctCount = 0;
 
+/* Mélange aléatoire */
 function shuffle(array) {
     for (let i = array.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
